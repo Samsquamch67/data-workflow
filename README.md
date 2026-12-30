@@ -26,6 +26,8 @@ The deck gives no margin, organic growth rate, backlog or customer concentration
 **[Chart 1: The 2027 target needs about $0.5B more than 25% growth delivers](chart_1_2027_bridge.tsv)**\
 *Source: Company data; our 2026E assumes Q4 revenue of $780M. Onnec at $498M.*
 
+Our 2026 estimate is $2.78B, up 61%, in line with guidance for growth [above 60%](https://stockanalysis.com/stocks/cbre/transcripts/555842-q1-2026/). [Onnec](https://ir.cbre.com/press-releases/detail/270/cbre-expands-critical-infrastructure-capabilities) should add about $498M in 2027. The rest must come from organic growth of about 44%, unless the target includes deals not yet announced. The 25% rate is management’s [five-year outlook](https://stockanalysis.com/stocks/cbre/transcripts/653578-q2-2026/) for data center services across CBRE, so it is a reference point, not a CIS forecast.
+
 ## Data center work runs through all four segments
 
 CBRE earns data center revenue at each stage of an asset’s life, from land to refit. The earnings quality differs widely by business.
