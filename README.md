@@ -32,14 +32,12 @@ Our 2026 estimate is $2.78B, up 61%, in line with guidance for growth [above 60%
 
 CBRE earns data center revenue at each stage of an asset’s life, from land to refit. The earnings quality differs widely by business.
 
-| Business | Segment | What it does | Scale | Earnings quality |
-| --- | --- | --- | --- | --- |
-| Network infrastructure (Direct Line, Onnec) | BOE | Cabling, racks and data hall fit-out | About $0.7B in 2026E U.S. cabling, from 8% of $9B | Project-based, with 3-5 year refresh cycles |
-| MEP projects and data center facilities management | BOE | Power and cooling upgrades, on-site operations | About $1.4B in 2026E (our residual); 1,300+ sites | Most recurring |
-| Pearce | BOE | Telecom, power and renewables maintenance | Just over $600M in 2026E | Recurring and seasonal; mostly not data centers |
-| Turner & Townsend | Project Management | Program and cost management for new builds | 150+ projects; over 30% annual growth for a decade | Multi-year, tied to new builds |
-| Leasing, sales and financing | Advisory | Hyperscale leases, site sales and debt | 250+ transactions in 2025 | High margin, lumpy |
-| Land development (Trammell Crow) | Real Estate Investments | Entitles and powers sites, then sells them | 20+ sites controlled | High margin, unpredictable |
+- **Network infrastructure (Direct Line, Onnec; BOE segment):** Cabling, racks and data hall fit-out. We estimate about $0.7B of U.S. cabling revenue in 2026, based on an 8% share of a $9B market. Work is project-based, with 3-5 year refresh cycles.
+- **MEP projects and data center facilities management (BOE):** Power and cooling upgrades, plus on-site operations at 1,300+ sites. We estimate about $1.4B of revenue in 2026, as the residual. This is the most recurring of the six.
+- **Pearce (BOE):** Telecom, power and renewables maintenance, with just over $600M of revenue in 2026E. Revenue is recurring and seasonal, but mostly not from data centers.
+- **Turner & Townsend (Project Management):** Program and cost management for new builds, with 150+ projects. Its data center business has grown over 30% a year for a decade. Work is multi-year and tied to new builds.
+- **Leasing, sales and financing (Advisory):** Hyperscale leases, site sales and debt, with 250+ transactions in 2025. Margins are high, but revenue is lumpy.
+- **Land development (Trammell Crow; Real Estate Investments):** Entitles and powers sites, then sells them, with 20+ sites controlled. Margins are high, but timing is unpredictable.
 
 ### Growth accelerated in Q3, even without Pearce
 
