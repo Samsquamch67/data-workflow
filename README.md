@@ -7,7 +7,7 @@ Data and formulas behind eight charts on CBRE's data center businesses and the U
 | 1 2027 bridge | Critical infrastructure revenue, 2026E to the 2027 target | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_1_2027_bridge.tsv) | [View](chart_1_2027_bridge.tsv) |
 | 2 CIS quarterly | Quarterly and annual critical infrastructure revenue | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_2_cis_quarterly.tsv) | [View](chart_2_cis_quarterly.tsv) |
 | 3 Infrastructure path | Infrastructure revenue, 2022 to 2030 | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_3_infrastructure_path.tsv) | [View](chart_3_infrastructure_path.tsv) |
-| 4 Peer scale | Data center revenue at CBRE, JLL and CWK | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_4_peer_scale.tsv) | [View](chart_4_peer_scale.tsv) |
+| 4 Peer scale | Data center revenue at CBRE, JLL, NMRK and CWK | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_4_peer_scale.tsv) | [View](chart_4_peer_scale.tsv) |
 | 5 Supply additions | Global supply, demand and annual additions | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_5_supply_additions.tsv) | [View](chart_5_supply_additions.tsv) |
 | 6 Stage exposure | CBRE businesses by project stage | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_6_stage_exposure.tsv) | [View](chart_6_stage_exposure.tsv) |
 | 7 Pipeline by stage | U.S. capacity by build stage | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_7_pipeline_by_stage.tsv) | [View](chart_7_pipeline_by_stage.tsv) |
