@@ -1,0 +1,24 @@
+U.S. construction activity and source comparison
+
+Measure	Value	Unit	Source	Link
+Operating Nov 2026	65.1	GW	Cleanview, Nov 17, 2026	https://newsletter.cleanview.co/p/data-center-construction-just-slowed
+Under construction Nov 2026	58.0	GW	Cleanview, Nov 17, 2026; foundation or steel visible	https://newsletter.cleanview.co/p/data-center-construction-just-slowed
+Under construction Oct 2025	30.6	GW	Cleanview, Nov 17, 2026	https://newsletter.cleanview.co/p/data-center-construction-just-slowed
+Starts last 12 months	38.0	GW	Cleanview, Nov 17, 2026	https://newsletter.cleanview.co/p/data-center-construction-just-slowed
+Starts Q2 2026	11.7	GW	Cleanview, Nov 17, 2026; 96 buildings	https://newsletter.cleanview.co/p/data-center-construction-just-slowed
+Starts Q3 2026	8.4	GW	Cleanview, Nov 17, 2026; 65 buildings	https://newsletter.cleanview.co/p/data-center-construction-just-slowed
+Starts October 2026	4.6	GW	Cleanview, Nov 17, 2026	https://newsletter.cleanview.co/p/data-center-construction-just-slowed
+
+Growth in capacity under construction	=B5/B6-1	%	Calculation	
+Share started in last 12 months (maximum)	=B7/B5	%	Calculation: upper bound; assumes none has finished	
+Completions implied last 12 months	=B6+B7-B5	GW	Calculation: approximate; dates do not align exactly	
+Change in starts Q3 vs Q2 2026	=B9/B8-1	%	Calculation	
+
+Other sources	Value	Unit	Source	Link
+Planned U.S. capacity	386	GW	Apollo chart of Cleanview data, Dec 2026, as cited by American Compute	https://www.amcompute.com/insights/planned-us-data-center-capacity
+Under construction, Americas	37.7	GW	Cushman & Wakefield Americas Data Center Update, H1 2026	https://www.cushmanwakefield.com/en/insights/americas-data-center-update
+Planned, Americas	285	GW	Cushman & Wakefield Americas Data Center Update, H1 2026	https://www.cushmanwakefield.com/en/insights/americas-data-center-update
+Average build time per building	323	days	Energy Aspects / Kayrros, 157 completed buildings (derived: 326 less 3)	https://www.energyaspects.com/resources/insights/two-thirds-of-planned-us-data-centre-capacity-has-yet-to-break-ground
+U.S. capacity by Dec 2027	92	GW	Goldman Sachs Research, Dec 17, 2026	https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow
+U.S. capacity additions 2026	18	GW	Goldman Sachs Research, Dec 17, 2026	https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow
+U.S. capacity additions 2028	52	GW	Goldman Sachs Research, Dec 17, 2026	https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow

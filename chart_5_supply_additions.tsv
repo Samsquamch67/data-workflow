@@ -1,0 +1,11 @@
+Chart 5: Global data center supply and demand (GW)
+
+Year	Supply	Demand	Shortfall	Annual additions	Demand / supply	Source	Link
+2025	85	90	=C4-B4		=C4/B4	CBRE Dec 7, 2026 deck, slide 3 (third-party consultant)	https://ir.cbre.com/_assets/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33478/pdf/Critical_Infrastructure_Investor_Meeting_vF.pdf
+2026E	106	119	=C5-B5	=B5-B4	=C5/B5	CBRE Dec 7, 2026 deck, slide 3 (third-party consultant)	https://ir.cbre.com/_assets/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33478/pdf/Critical_Infrastructure_Investor_Meeting_vF.pdf
+2027E	132	156	=C6-B6	=B6-B5	=C6/B6	CBRE Dec 7, 2026 deck, slide 3 (third-party consultant)	https://ir.cbre.com/_assets/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33478/pdf/Critical_Infrastructure_Investor_Meeting_vF.pdf
+2028E	161	195	=C7-B7	=B7-B6	=C7/B7	CBRE Dec 7, 2026 deck, slide 3 (third-party consultant)	https://ir.cbre.com/_assets/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33478/pdf/Critical_Infrastructure_Investor_Meeting_vF.pdf
+2029E	196	235	=C8-B8	=B8-B7	=C8/B8	CBRE Dec 7, 2026 deck, slide 3 (third-party consultant)	https://ir.cbre.com/_assets/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33478/pdf/Critical_Infrastructure_Investor_Meeting_vF.pdf
+2030E	234	278	=C9-B9	=B9-B8	=C9/B9	CBRE Dec 7, 2026 deck, slide 3 (third-party consultant)	https://ir.cbre.com/_assets/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33478/pdf/Critical_Infrastructure_Investor_Meeting_vF.pdf
+
+Growth in additions a year 2026E to 2030E	=(E9/E5)^(1/4)-1					Calculation	

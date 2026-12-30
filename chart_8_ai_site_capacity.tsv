@@ -1,0 +1,95 @@
+Chart 8: Power capacity at tracked U.S. AI sites (GW at year end)
+
+Year end	Capacity (GW)	Annual addition	Status	Source	Link
+2024	=SUM(F16:F95)/1000		Estimated from imagery	Calculation from site rows below; Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+2025	=SUM(G16:G95)/1000	=B5-B4	Estimated from imagery	Calculation from site rows below; Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+2026	=SUM(H16:H95)/1000	=B6-B5	Estimated from imagery	Calculation from site rows below; Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+2027E	=SUM(I16:I95)/1000	=B7-B6	Projected	Calculation from site rows below; Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+2028E	=SUM(J16:J95)/1000	=B8-B7	Projected	Calculation from site rows below; Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+
+Median months, land clearing to first operating building	=MEDIAN(E16:E95)			Calculation	
+Sites with usable dates	=COUNT(E16:E95)			Calculation	
+
+Site data. Power in MW. Dates extracted by us from status notes; approximate.
+
+Site	Owner	Land clearing	First building operating	Months	2024 MW	2025 MW	2026 MW	2027E MW	2028E MW	Source	Link
+AWS Berwick	Amazon	2021-07-01	2025-09-09	=(D16-C16)/30.4	0.0	66.0	139.0	212.0	212.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+AWS New Albany	Amazon	2022-06-01	2024-12-01	=(D17-C17)/30.4	136.0	136.0	255.0	405.0	405.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Amazon Madison Mega Site	Amazon	2023-10-02	2025-06-23	=(D18-C18)/30.4	0.0	341.0	341.0	478.0	819.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Amazon Ridgeland	Amazon	2024-02-24	2026-05-15	=(D19-C19)/30.4	0.0	0.0	273.0	341.0	1008.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Anthropic Abernathy	AI XPV Platform				0	0.0	0.0	240.0	240.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Anthropic Barber Lake	Cipher Mining	2025-09-18	2026-12-30	=(D21-C21)/30.4	0	0.0	244.0	300.0	300.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Anthropic Lake Mariner	AI XPV Platform	2025-06-11	2026-05-31	=(D22-C22)/30.4	0	0.0	245.0	441.0	441.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Anthropic River Bend	AI XPV Platform				0	0.0	0.0	330.0	330.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Anthropic-Amazon New Carlisle	Amazon	2024-02-09	2025-06-23	=(D24-C24)/30.4	0.0	751.0	1244.0	1244.0	2310.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Colossus 1	SpaceXSI				181.0	442.0	425.0	425.0	425.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Colossus 2	SpaceXSI	2025-02-28	2025-10-19	=(D26-C26)/30.4	0	323.0	1680.0	2395.0	2395.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Core42 Lake Mariner	Core42	2024-10-01	2025-10-01	=(D27-C27)/30.4	0.0	19.0	58.0	58.0	58.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+CoreWeave Chester VA	CoreWeave				38.0	38.0	114.0	197.0	197.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+CoreWeave Dalton 1 & 2	CoreWeave				0.0	0.0	40.0	40.0	40.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+CoreWeave Denton TX	CoreWeave				0.0	94.0	367.0	395.0	395.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+CoreWeave Ellendale ND	CoreWeave	2023-10-31	2025-10-27	=(D31-C31)/30.4	0.0	88.0	88.0	520.0	520.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+CoreWeave Lancaster Greenfield site	CoreWeave				0	0.0	0.0	124.0	124.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+CoreWeave Marble NC	CoreWeave				0.0	0.0	91.0	91.0	91.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+CoreWeave Muskogee OK	CoreWeave				0.0	0.0	0.0	181.0	181.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Coreweave Helios	CoreWeave	2025-05-01	2026-08-30	=(D35-C35)/30.4	0	0.0	200.0	200.0	600.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Crusoe Abilene Expansion	Microsoft				0	0.0	0.0	941.0	941.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Goodnight	Google				0	0.0	0.0	1294.1	1294.1	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Arcola	Google				0.0	0.0	93.0	93.0	93.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Bristow	Google	2021-07-01	2024-04-29	=(D39-C39)/30.4	104.0	208.0	286.0	286.0	286.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Cedar Rapids	Google				0.0	0.0	0.0	524.0	524.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Columbus	Google	2021-10-01	2024-04-01	=(D41-C41)/30.4	78.0	260.0	364.0	464.0	464.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Council Bluffs (East)	Google	2022-09-06	2024-11-19	=(D42-C42)/30.4	95.0	190.0	284.0	284.0	284.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Fort Wayne	Google	2024-03-01	2026-12-01	=(D43-C43)/30.4	0.0	0.0	207.0	621.0	1035.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Kansas City East	Google	2023-12-01	2026-08-01	=(D44-C44)/30.4	0.0	0.0	126.0	126.0	126.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Lancaster	Google	2021-10-01	2024-01-01	=(D45-C45)/30.4	82.0	164.0	164.0	164.0	164.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Lincoln	Google	2023-06-01	2026-05-12	=(D46-C46)/30.4	0.0	0.0	170.0	339.0	339.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Mesa	Google	2023-08-01	2025-07-01	=(D47-C47)/30.4	0.0	126.0	237.0	237.0	237.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Midlothian	Google	2023-11-28	2026-04-19	=(D48-C48)/30.4	0.0	0.0	123.0	123.0	123.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google New Albany	Google	2021-03-01	2024-04-20	=(D49-C49)/30.4	173.0	400.0	400.0	400.0	400.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Omaha	Google	2021-11-25	2024-04-08	=(D50-C50)/30.4	189.0	189.0	284.0	284.0	474.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Papillion	Google	2020-03-04	2023-01-23	=(D51-C51)/30.4	284.0	284.0	284.0	284.0	284.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Pryor (North)	Google	2019-08-01	2024-07-19	=(D52-C52)/30.4	63.0	63.0	442.0	442.0	442.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Red Oak	Google	2023-03-01	2025-08-25	=(D53-C53)/30.4	0.0	93.0	185.0	185.0	185.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google Storey County	Google	2019-03-18	2023-08-30	=(D54-C54)/30.4	107.0	214.0	214.0	389.0	389.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Google The Dalles	Google	2023-03-01	2025-03-07	=(D55-C55)/30.4	0.0	93.0	185.0	185.0	185.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Aiken	Meta	2024-03-01	2026-08-07	=(D56-C56)/30.4	0.0	0.0	168.0	168.0	168.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Bowling Green	Meta				0.0	0.0	0.0	220.0	570.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Cheyenne	Meta	2024-05-01	2026-07-25	=(D58-C58)/30.4	0.0	0.0	182.0	249.0	249.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Eagle Mountain	Meta	2023-08-01	2025-12-07	=(D59-C59)/30.4	0.0	179.0	179.0	179.0	179.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Gallatin	Meta	2023-09-11	2026-08-24	=(D60-C60)/30.4	0.0	0.0	114.0	114.0	114.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Huntsville	Meta	2021-12-13	2026-03-04	=(D61-C61)/30.4	0.0	0.0	198.0	198.0	198.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Hyperion	Meta				0.0	0.0	0.0	0.0	1508.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Jeffersonville	Meta	2024-02-01	2026-06-04	=(D63-C63)/30.4	0.0	0.0	241.0	241.0	241.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Kuna	Meta	2022-07-01	2026-06-01	=(D64-C64)/30.4	0.0	0.0	198.0	198.0	198.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Los Lunas	Meta	2024-07-24	2026-03-01	=(D65-C65)/30.4	0.0	0.0	147.0	147.0	273.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Montgomery	Meta	2024-03-01	2026-06-18	=(D66-C66)/30.4	0.0	0.0	199.0	465.0	465.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Prometheus	Meta	2022-04-14	2025-07-01	=(D67-C67)/30.4	0.0	397.0	1083.0	1848.0	1848.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Rosemount	Meta	2024-02-01	2026-06-19	=(D68-C68)/30.4	0.0	0.0	241.0	241.0	241.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Sarpy	Meta				0.0	0.0	105.0	105.0	105.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta Temple	Meta	2022-04-01	2025-12-09	=(D70-C70)/30.4	0.0	198.0	231.0	231.0	231.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Meta-QTS Hillsboro 2	Meta	2021-04-01	2023-08-02	=(D71-C71)/30.4	243.0	243.0	243.0	243.0	243.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Microsoft Fairwater Atlanta	Microsoft	2023-04-09	2025-10-14	=(D72-C72)/30.4	0.0	433.0	859.0	859.0	859.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Microsoft Fairwater Wisconsin	Microsoft	2023-07-14	2026-04-16	=(D73-C73)/30.4	0.0	0.0	442.0	442.0	885.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Microsoft Goodyear	Microsoft	2021-06-21	2023-04-24	=(D74-C74)/30.4	53.0	263.0	263.0	263.0	263.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Microsoft Project Osmium	Microsoft	2018-12-18	2021-01-01	=(D75-C75)/30.4	114.0	228.0	228.0	228.0	228.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Microsoft SAT14	Microsoft	2022-02-18	2024-07-01	=(D76-C76)/30.4	26.0	26.0	66.0	66.0	66.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Microsoft SAT40	Microsoft	2018-12-28	2024-05-24	=(D77-C77)/30.4	66.0	106.0	106.0	106.0	106.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Microsoft-Nebius New Jersey	Nebius	2024-05-31	2026-04-15	=(D78-C78)/30.4	0.0	0.0	70.0	70.0	70.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+OpenAI Stargate Abilene	Oracle	2024-05-31	2025-09-26	=(D79-C79)/30.4	0.0	288.0	1154.0	1154.0	1154.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+OpenAI Stargate Lordstown	Softbank				0	0.0	0.0	300.0	300.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+OpenAI Stargate Michigan	Oracle				0	0.0	0.0	0.0	1383.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+OpenAI Stargate Milam	Softbank				0	0.0	0.0	0.0	1200.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+OpenAI Stargate New Mexico	Oracle				0	0.0	0.0	0.0	2450.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+OpenAI Stargate Shackelford	Oracle				0	0.0	0.0	588.0	1960.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+OpenAI Stargate Wisconsin	Oracle				0	0	0.0	0.0	1300.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+QTS Cedar Rapids	Meta				0.0	0.0	0.0	1587.0	1587.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+QTS Eagle Mountain	Meta				0.0	0.0	0.0	411.0	411.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+QTS Richmond 1		2023-09-01	2024-01-29	=(D88-C88)/30.4	132.0	333.0	333.0	333.0	333.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+QTS Richmond 2		2022-04-01	2025-02-04	=(D89-C89)/30.4	0.0	202.0	252.0	252.0	252.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+QTS Richmond 3		2024-04-01	2026-02-13	=(D90-C90)/30.4	0.0	0.0	202.0	336.0	336.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+STACK Infrastructure NVA02		2019-10-19	2024-10-01	=(D91-C91)/30.4	118.0	118.0	118.0	118.0	487.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Starbase	SpaceXSI				0	0	0.0	748.0	748.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Stream Phoenix		2023-08-01	2026-05-01	=(D93-C93)/30.4	0.0	0.0	77.0	77.0	77.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+Vantage TX1		2023-12-15	2026-02-15	=(D94-C94)/30.4	0.0	0.0	44.8	179.2	179.2	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers
+xAI QTS Atlanta	SpaceXSI				0.0	24.0	24.0	24.0	24.0	Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026	https://epoch.ai/data/ai-data-centers

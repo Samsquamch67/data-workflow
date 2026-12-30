@@ -1,0 +1,21 @@
+Chart 1: 2027 CIS revenue bridge ($M). CIS = critical infrastructure services
+
+Inputs	Value	Unit	Source	Link
+CIS revenue Q1 2026	578	$M	CBRE Q1 2026 10-Q, segment results	https://ir.cbre.com/financial-reports/sec-filings/content/0001138118-26-000015/0001138118-26-000015.pdf
+CIS revenue Q2 2026	676	$M	CBRE Q2 2026 10-Q, segment results	https://ir.cbre.com/financial-reports/sec-filings/content/0001138118-26-000024/0001138118-26-000024.pdf
+CIS revenue Q3 2026	744	$M	CBRE Q3 2026 10-Q, segment results	https://ir.cbre.com/financial-reports/sec-filings/content/0001138118-26-000031/0001138118-26-000031.pdf
+CIS revenue Q4 2026E	780	$M	Our estimate: modest step up from Q3; no quarterly guidance	
+Onnec revenue 2027E	498	$M	CBRE press release, Oct 20, 2026 (GBP 370M)	https://ir.cbre.com/financial-reports/sec-filings/content/0001193125-26-426827/0001193125-26-426827.pdf
+CIS revenue target 2027E	4500	$M	CBRE Dec 7, 2026 deck, slide 4 (nearly $4.5B)	https://ir.cbre.com/_assets/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33478/pdf/Critical_Infrastructure_Investor_Meeting_vF.pdf
+Guided data center services growth	25%	% a year	CBRE Q2 2026 call: about 25% a year for five years; all segments, so a reference rate	https://stockanalysis.com/stocks/cbre/transcripts/653578-q2-2026/
+
+Bridge	Base	Height	Cumulative	Source
+2026E	0	=SUM(B4:B7)	=C13	Calculation: four quarters
+Onnec	=D13	=B8	=B14+C14	Input row 8
+Growth at 25%	=D14	=C13*B10	=B15+C15	Calculation: guided rate on 2026E
+Extra growth needed	=D15	=B9-D15	=B16+C16	Calculation: plug to target
+2027E	0	=B9	=C17	Input row 9
+
+Organic growth needed 2027E	=(B9-B8)/C13-1	%	Calculation
+Growth 2026E over 2025	=C13/B21-1	%	Calculation
+CIS revenue 2025	1721	$M	CBRE restated history, Mar 24, 2026, SOP detail	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx

@@ -1,0 +1,10 @@
+Chart 7: Tracked U.S. capacity by build stage (GW). 163 campuses above 50 MW; release dated Nov 2, 2026.
+
+Stage	Total	Delayed	On schedule	Share of total	Delayed share	Source	Link
+Not started	83.2			=B4/B$9		Energy Aspects / Kayrros, Figure 1 (read from chart)	https://www.energyaspects.com/resources/insights/two-thirds-of-planned-us-data-centre-capacity-has-yet-to-break-ground
+Field preparation	16.6	5.6	=B5-C5	=B5/B$9	=C5/B5	Energy Aspects / Kayrros, Figure 1 (read from chart)	https://www.energyaspects.com/resources/insights/two-thirds-of-planned-us-data-centre-capacity-has-yet-to-break-ground
+Under construction	21.7	3.3	=B6-C6	=B6/B$9	=C6/B6	Energy Aspects / Kayrros, Figure 1 (read from chart)	https://www.energyaspects.com/resources/insights/two-thirds-of-planned-us-data-centre-capacity-has-yet-to-break-ground
+Construction completed	2.8	0.1	=B7-C7	=B7/B$9	=C7/B7	Energy Aspects / Kayrros, Figure 1 (read from chart)	https://www.energyaspects.com/resources/insights/two-thirds-of-planned-us-data-centre-capacity-has-yet-to-break-ground
+Operating	9.2			=B8/B$9		Energy Aspects / Kayrros, Figure 1 (read from chart)	https://www.energyaspects.com/resources/insights/two-thirds-of-planned-us-data-centre-capacity-has-yet-to-break-ground
+Total	=SUM(B4:B8)	=SUM(C4:C8)				Calculation	
+Broken ground, not operating	=SUM(B5:B7)	=C9	=B10-C10	=B10/B$9	=C10/B10	Calculation	

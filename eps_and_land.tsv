@@ -1,0 +1,31 @@
+EPS contribution from infrastructure, and 2025 land profit
+
+Inputs	Value	Unit	Source	Link
+Infrastructure revenue 2026E	=B5/(1+B6)	$M	Calculation: 2027E target divided by 1 plus growth	
+Infrastructure revenue target 2027E	7000	$M	CBRE press release, Oct 20, 2026 (nearly $7.0B)	https://ir.cbre.com/financial-reports/sec-filings/content/0001193125-26-426827/0001193125-26-426827.pdf
+Growth 2027E over 2026E	40%	%	CBRE Q3 2026 call: more than 40%	https://stockanalysis.com/stocks/cbre/transcripts/718295-q3-2026/
+Interest on Onnec payment	30	$M	Our estimate: $610M at about 4.9%, the rate on CBRE Nov 2025 notes	https://ir.cbre.com/financial-reports/sec-filings/content/0001138118-26-000031/0001138118-26-000031.pdf
+Tax rate	23%	%	Our estimate	
+Diluted shares	292	M	CBRE Q3 2026 slides (291.6M, rounded)	https://d1io3yog0oux5.cloudfront.net/_c5bec3ae4d0d5e93de1ce3fda8af9248/cbre/db/3606/33474/presentation/2026+Q3+Earnings+Slides+Final.pdf
+2026 core EPS guidance midpoint	7.85	$	CBRE Q3 2026 slides ($7.80-7.90)	https://d1io3yog0oux5.cloudfront.net/_c5bec3ae4d0d5e93de1ce3fda8af9248/cbre/db/3606/33474/presentation/2026+Q3+Earnings+Slides+Final.pdf
+2027 core EPS growth path	15%	%	CBRE Q3 2026 call	https://stockanalysis.com/stocks/cbre/transcripts/718295-q3-2026/
+
+EPS sensitivity	Low	Base	High	Source
+EBITDA margin	8%	10%	12%	Our estimate: 2030 goal implies about 10%
+Added revenue ($M)	=$B$5-$B$4	=$B$5-$B$4	=$B$5-$B$4	Calculation
+Added EBITDA ($M)	=B15*B14	=C15*C14	=D15*D14	Calculation
+Added core EPS ($)	=(B16-$B$7)*(1-$B$8)/$B$9	=(C16-$B$7)*(1-$B$8)/$B$9	=(D16-$B$7)*(1-$B$8)/$B$9	Calculation
+EPS growth needed ($)	=$B$10*$B$11	=$B$10*$B$11	=$B$10*$B$11	Calculation
+Share of growth needed	=B17/B18	=C17/C18	=D17/D18	Calculation
+
+2025 land profit	Value	Unit	Source	Link
+Core EBITDA 2025	3157	$M	CBRE restated history, Mar 24, 2026	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+Data center share of core EBITDA	15%	%	CBRE June 2026 investor overview, slide 12 (about 15%)	https://d1io3yog0oux5.cloudfront.net/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33471/pdf/CBRE+Investor+Overview+Deck.pdf
+Portion excluding land	50%	%	CBRE June 2026 investor overview, slide 12 (about half)	https://d1io3yog0oux5.cloudfront.net/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33471/pdf/CBRE+Investor+Overview+Deck.pdf
+Data center revenue 2025	2500	$M	CBRE June 2026 investor overview, slide 14 (about $2.5B)	https://d1io3yog0oux5.cloudfront.net/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33471/pdf/CBRE+Investor+Overview+Deck.pdf
+Real Estate Investments operating profit 2025	324	$M	CBRE restated history, Mar 24, 2026	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+Data center EBITDA	=B22*B23	$M	Calculation	
+Services EBITDA excluding land	=B27*B24	$M	Calculation	
+Implied land profit	=B27-B28	$M	Calculation	
+Services margin	=B28/B25	%	Calculation	
+Land share of REI operating profit	=B29/B26	%	Calculation	

@@ -1,0 +1,18 @@
+Chart 3: CBRE infrastructure services revenue ($B)
+
+Year	Actual	Target or implied	Source	Link
+2022	1.6		CBRE June 2026 investor overview, slide 12	https://d1io3yog0oux5.cloudfront.net/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33471/pdf/CBRE+Investor+Overview+Deck.pdf
+2023	1.8		CBRE June 2026 investor overview, slide 12	https://d1io3yog0oux5.cloudfront.net/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33471/pdf/CBRE+Investor+Overview+Deck.pdf
+2024	2.3		CBRE June 2026 investor overview, slide 12	https://d1io3yog0oux5.cloudfront.net/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33471/pdf/CBRE+Investor+Overview+Deck.pdf
+2025	3.3		CBRE June 2026 investor overview, slide 12	https://d1io3yog0oux5.cloudfront.net/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33471/pdf/CBRE+Investor+Overview+Deck.pdf
+2026E		=C9/(1+B14)	Calculation: 2027E target divided by 1 plus growth; upper bound	
+2027E		7.0	CBRE press release, Oct 20, 2026 (nearly $7.0B; excludes land sales)	https://ir.cbre.com/financial-reports/sec-filings/content/0001193125-26-426827/0001193125-26-426827.pdf
+2028E			Not provided by company	
+2029E			Not provided by company	
+2030E		10.0	CBRE Q2 2026 call	https://stockanalysis.com/stocks/cbre/transcripts/653578-q2-2026/
+
+Growth 2027E over 2026E	40%		CBRE Q3 2026 call: more than 40%	https://stockanalysis.com/stocks/cbre/transcripts/718295-q3-2026/
+Growth a year 2027E to 2030E	=(C12/C9)^(1/3)-1		Calculation	
+Data center revenue 2025 ($B)	2.5		CBRE June 2026 investor overview, slide 14 (about $2.5B)	https://d1io3yog0oux5.cloudfront.net/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33471/pdf/CBRE+Investor+Overview+Deck.pdf
+Guided data center services growth	25%		CBRE Q2 2026 call	https://stockanalysis.com/stocks/cbre/transcripts/653578-q2-2026/
+Data center services 2030 at guided rate ($B)	=B16*(1+B17)^5		Calculation	

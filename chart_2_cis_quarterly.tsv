@@ -1,0 +1,30 @@
+Chart 2: CIS revenue by quarter ($M)
+
+Quarter	Revenue	Pass-through costs	Before Pearce	After Pearce	Net revenue	Pass-through share	YoY growth	Source	Link
+Q1 24	207	96	=B4		=B4-C4	=C4/B4		CBRE Restated history, Mar 24, 2026	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+Q2 24	236	106	=B5		=B5-C5	=C5/B5		CBRE Restated history, Mar 24, 2026	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+Q3 24	312	126	=B6		=B6-C6	=C6/B6		CBRE Restated history, Mar 24, 2026	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+Q4 24	351	174	=B7		=B7-C7	=C7/B7		CBRE Restated history, Mar 24, 2026	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+Q1 25	338	150	=B8		=B8-C8	=C8/B8	=B8/B4-1	CBRE Q1 2026 10-Q comparative; pass-through from restated history	https://ir.cbre.com/financial-reports/sec-filings/content/0001138118-26-000015/0001138118-26-000015.pdf
+Q2 25	403	197	=B9		=B9-C9	=C9/B9	=B9/B5-1	CBRE Q2 2026 10-Q comparative; pass-through from restated history	https://ir.cbre.com/financial-reports/sec-filings/content/0001138118-26-000024/0001138118-26-000024.pdf
+Q3 25	414	186	=B10		=B10-C10	=C10/B10	=B10/B6-1	CBRE Q3 2026 10-Q comparative; pass-through from restated history	https://ir.cbre.com/financial-reports/sec-filings/content/0001138118-26-000031/0001138118-26-000031.pdf
+Q4 25	563	231		=B11	=B11-C11	=C11/B11	=B11/B7-1	CBRE Restated history, Mar 24, 2026	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+Q1 26	578			=B12			=B12/B8-1	CBRE Q1 2026 10-Q	https://ir.cbre.com/financial-reports/sec-filings/content/0001138118-26-000015/0001138118-26-000015.pdf
+Q2 26	676			=B13			=B13/B9-1	CBRE Q2 2026 10-Q	https://ir.cbre.com/financial-reports/sec-filings/content/0001138118-26-000024/0001138118-26-000024.pdf
+Q3 26	744			=B14			=B14/B10-1	CBRE Q3 2026 10-Q	https://ir.cbre.com/financial-reports/sec-filings/content/0001138118-26-000031/0001138118-26-000031.pdf
+
+Annual	Revenue	Pass-through costs			Net revenue	Pass-through share	YoY growth	Source	Link
+2022	814	420			=B17-C17	=C17/B17		CBRE restated history, Mar 24, 2026	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+2023	858	434			=B18-C18	=C18/B18	=B18/B17-1	CBRE restated history, Mar 24, 2026	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+2024	1106	502			=B19-C19	=C19/B19	=B19/B18-1	CBRE restated history, Mar 24, 2026	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+2025	1721	764			=B20-C20	=C20/B20	=B20/B19-1	CBRE restated history, Mar 24, 2026; $3M above the sum of quarters shown	https://d1io3yog0oux5.cloudfront.net/_12e670f31501230541552e24c22c3bb6/cbre/files/pages/cbre/db/3583/content/CBRE-2026.03.24-8K_Restatement.xlsx
+TTM Q3 26	=SUM(B11:B14)							Calculation; ties to $2.6B in the Dec 7 deck	https://ir.cbre.com/_assets/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33478/pdf/Critical_Infrastructure_Investor_Meeting_vF.pdf
+
+Growth excluding Pearce	Value							Source	Link
+Data center solutions growth Q2 26	30%							CBRE Q2 2026 call: nearly 30%	https://stockanalysis.com/stocks/cbre/transcripts/653578-q2-2026/
+Pearce revenue Q2 26 implied	=B13-B9*(1+B24)							Calculation	
+Pearce revenue Q3 26E	150							Our estimate: held near the Q2 implied level	
+Range either side	20							Our estimate	
+Q3 growth excluding Pearce, base	=(B14-B26)/B10-1							Calculation	
+Q3 growth, low Pearce	=(B14-(B26-B27))/B10-1							Calculation	
+Q3 growth, high Pearce	=(B14-(B26+B27))/B10-1							Calculation	
