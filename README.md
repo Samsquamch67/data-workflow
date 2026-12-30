@@ -55,17 +55,24 @@ Reported revenue also overstates scale. Pass-through costs were 44% of CIS reven
 
 CBRE set a goal of $10B in infrastructure revenue and over $1B of EBITDA by 2030 on its Q2 call. In November the CEO said the company was [ahead of that plan](https://stockanalysis.com/stocks/cbre/transcripts/799311-j-p-morgan-2026-ultimate-services-investor-conference/). Data center services alone would reach about $7.6B by 2030 if they compounded at the guided 25% from $2.5B in 2025. We see a higher 2030 goal as a plausible 2027 catalyst.
 
-### Infrastructure could supply about 38% of 2027 EPS growth
+### Infrastructure alone will not deliver 15% EPS growth
 
-Two disclosures point to a services margin near 10% of gross revenue. The 2030 goal implies about 10%. Data center services EBITDA of about $237M in 2025, excluding land, was about 9.5% of $2.5B in revenue.
+CBRE sees a path to 15% core EPS growth in 2027. From the $7.85 midpoint of 2026 guidance, that requires about $1.18 a share. We estimate infrastructure supplies about $0.45, or 38% of it.
 
-| Infrastructure EBITDA margin | Added 2027 EBITDA | Added core EPS | Share of growth needed for 15% path |
-| --- | --- | --- | --- |
-| 8% | $160M | $0.34 | 29% |
-| 10% | $200M | $0.45 | 38% |
-| 12% | $240M | $0.55 | 47% |
+| How infrastructure adds to 2027 EPS | Amount |
+| --- | --- |
+| Added revenue, from about $5.0B to $7.0B | $2.0B |
+| Added EBITDA at a 10% margin | $200M |
+| Less interest on the $610M Onnec payment | -$30M |
+| Less tax at 23% | -$39M |
+| Added earnings | $131M |
+| Per share, on 292M shares | $0.45 |
 
-This applies to $2.0B of added revenue, including Onnec. We assume $30M of interest on the $610M Onnec payment, a 23% tax rate and 292M shares. The 15% path means about $1.18 of EPS growth from the $7.85 midpoint of 2026 guidance. The balance must come from facilities management, advisory, buybacks, land sales or further M&A.
+The other $0.73 must come from facilities management, advisory, buybacks, land sales or further M&A. Some of that depends on real estate capital markets, which management expects to stay [roughly flat through at least mid-2027](https://stockanalysis.com/stocks/cbre/transcripts/799311-j-p-morgan-2026-ultimate-services-investor-conference/).
+
+The margin is our estimate, because CBRE does not disclose one. Its 2030 goal implies just over 10%. Data center services earned about 9.5% in 2025 on our math: $237M of EBITDA, excluding land, on $2.5B of revenue. At an 8% margin, infrastructure adds $0.34 and supplies 29% of the growth needed. At 12%, it adds $0.55 and supplies 47%.
+
+Our $0.45 likely leans high. It does not deduct depreciation or the share of Turner & Townsend profit owed to minority owners.
 
 ### Land gains deserve a lower multiple
 
