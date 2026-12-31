@@ -1,0 +1,25 @@
+Page 25: Income-Adjusted Spend-Down Years vs. Senior Housing Rent
+
+Year	CPI-adjusted SH annual rent ($K)	Income-adjusted spend-down years	Source
+2010	57.2	22.1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (partly read from chart: CPI-adjusted SH annual rent ($K))
+2011	56.5		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (read from chart)
+2012	56.5		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (read from chart)
+2013	57.1	15.6	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (partly read from chart: CPI-adjusted SH annual rent ($K))
+2014	57.5		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (read from chart)
+2015	59		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (read from chart)
+2016	60.3	50.8	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (partly read from chart: CPI-adjusted SH annual rent ($K))
+2017	60.9		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (read from chart)
+2018	61.7		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (read from chart)
+2019	63	42.5	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (partly read from chart: CPI-adjusted SH annual rent ($K))
+2020	63.6		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (read from chart)
+2021	62		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (read from chart)
+2022	61.1	49.6	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (partly read from chart: CPI-adjusted SH annual rent ($K))
+2023	62.7		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (read from chart)
+2024	63.9		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (read from chart)
+2025	65.5		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 25 (printed)
+
+Chart type	Column + line with markers on secondary axis
+Axes	Rent $0K to $80K (left); years 0 to 80 (right)
+Series colors	Columns #062027 (near-black); line #EC5B18 (orange). Connect the line across blank years. After 2022 the report draws a dashed arrow off the top: in 2025 income exceeds rent, so there is no spend-down value to plot.
+Source	Federal Reserve SCF, 2025 release; NIC MAP; FRED CPI-U. Rents: 4Q each year, Primary and Secondary Markets, July 2025 dollars
+Accuracy	Rent +/-$0.1K; spend-down years printed

@@ -1,0 +1,27 @@
+Page 7: Total Occupancy Increased 200+ BPS 4 Straight Years
+
+Quarter	All occupancy	YoY change (as plotted)	YoY change (bps)	YoY from rounded occupancy (check)	Source
+4Q2008	88.5%				NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2009	87.3%	-1.16%	=C5*10000	=B5-B4	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2010	87.8%	0.44%	=C6*10000	=B6-B5	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2011	88.5%	0.74%	=C7*10000	=B7-B6	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2012	89.4%	0.88%	=C8*10000	=B8-B7	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2013	89.7%	0.33%	=C9*10000	=B9-B8	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2014	90.3%	0.62%	=C10*10000	=B10-B9	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2015	89.9%	-0.38%	=C11*10000	=B11-B10	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2016	89.0%	-0.85%	=C12*10000	=B12-B11	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2017	88.2%	-0.80%	=C13*10000	=B13-B12	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2018	87.6%	-0.65%	=C14*10000	=B14-B13	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2019	87.3%	-0.32%	=C15*10000	=B15-B14	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2020	80.1%	-7.19%	=C16*10000	=B16-B15	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2021	80.7%	0.63%	=C17*10000	=B17-B16	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2022	83.2%	2.53%	=C18*10000	=B18-B17	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2023	85.4%	2.20%	=C19*10000	=B19-B18	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2024	87.4%	2.03%	=C20*10000	=B20-B19	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+4Q2025	89.4%	2.03%	=C21*10000	=B21-B20	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 7 (read from chart)
+
+Chart type	Column + line with markers on secondary axis
+Axes	Columns 78% to 94% (left); line -10% to 4% (right)
+Series colors	Columns #42555C (slate), vertical hatch; line #EC5B18 (orange)
+Source	NIC MAP
+Accuracy	Occupancy 0.1 pt; YoY +/-0.03 pt. YoY was plotted from unrounded data, so it differs slightly from the rounded columns

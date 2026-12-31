@@ -1,0 +1,35 @@
+Page 30: Investment Capital Needed to Maintain Current 80+ Penetration Rate | 2025-2050
+
+Year	Current pace investment ($B, bottom)	Investment gap ($B, top)	Total bar height ($B)	Source
+2025	13	62.7	=B4+C4	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (partly read from chart: Current pace investment ($B, bottom))
+2026	19	91	=B5+C5	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2027	24	172	=B6+C6	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2028	30	231	=B7+C7	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2029	35	287	=B8+C8	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2030	43	340.8	=B9+C9	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (partly read from chart: Current pace investment ($B, bottom))
+2031	48	394	=B10+C10	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2032	54	451	=B11+C11	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2033	59	510	=B12+C12	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2034	64	566	=B13+C13	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2035	72	622.8	=B14+C14	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (partly read from chart: Current pace investment ($B, bottom))
+2036	78	678	=B15+C15	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2037	83	735	=B16+C16	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2038	91	788	=B17+C17	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2039	97	839.5	=B18+C18	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (partly read from chart: Current pace investment ($B, bottom))
+2040	102	888	=B19+C19	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2041	107	933	=B20+C20	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2042	115	971	=B21+C21	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2043	121	1006	=B22+C22	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2044	126	1035.6	=B23+C23	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (partly read from chart: Current pace investment ($B, bottom))
+2045	134	1054	=B24+C24	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2046	140	1065	=B25+C25	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2047	148	1065	=B26+C26	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2048	153	1065	=B27+C27	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2049	158	1068	=B28+C28	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (read from chart)
+2050	166	1075.5	=B29+C29	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 30 (partly read from chart: Current pace investment ($B, bottom))
+
+Chart type	Stacked column
+Axes	$0 to $1,400B, step $200B
+Series colors	Current pace #062027 (near-black); gap #EC5B18 (orange). Printed labels sit on top of the bars but show the gap only, not the total.
+Source	NIC MAP; U.S. Census Bureau
+Accuracy	Read values +/-$3B; six gap values printed

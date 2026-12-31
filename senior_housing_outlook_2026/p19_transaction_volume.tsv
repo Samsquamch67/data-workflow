@@ -1,0 +1,25 @@
+Page 19: Total Senior Housing Transactions
+
+Year	SH transaction volume ($B)	YoY change (as plotted)	Printed volume label ($B)	YoY from column B (check)	Source
+2010	4.83	139.0%	4.8		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2011	14.08	193.8%	14.1	=B5/B4-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2012	7.98	-43.8%	8	=B6/B5-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2013	11.84	48.1%	11.9	=B7/B6-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2014	14.11	19.1%	14.1	=B8/B7-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2015	14.49	2.7%	14.5	=B9/B8-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2016	7.81	-46.3%	7.8	=B10/B9-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2017	9.55	22.2%	9.6	=B11/B10-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2018	9.22	-3.7%	9.2	=B12/B11-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2019	12.11	31.4%	12.1	=B13/B12-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2020	6.07	-50.1%	6.1	=B14/B13-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2021	11.96	97.1%	12	=B15/B14-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2022	7.16	-40.1%	7.2	=B16/B15-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2023	7.25	1.2%	7.3	=B17/B16-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2024	11.87	63.8%	11.9	=B18/B17-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+2025	15.11	27.1%	15.1	=B19/B18-1	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 19 (partly read from chart: SH transaction volume ($B); YoY change (as plotted))
+
+Chart type	Column + line with markers on secondary axis
+Axes	Columns $0 to $18B (left); line -100% to 200% (right)
+Series colors	Columns #062027 (near-black); line #EC5B18 (orange)
+Source	NIC MAP
+Accuracy	Volume +/-$0.03B (printed labels are one decimal); YoY +/-1 pt

@@ -1,0 +1,15 @@
+Page 14: 4Q25 Median Occupancy vs. Construction Pipeline by Metro | Primary and Secondary Markets
+
+4Q25 median occupancy	Construction 0% of inventory	0.1% to 1%	1% to 2%	2%+	Row total	Source
+95%+	14	4	1	9	=SUM(B4:E4)	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 14 (printed)
+93% to 94%	13	3	3	11	=SUM(B5:E5)	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 14 (printed)
+90% to 92%	22	6	10	18	=SUM(B6:E6)	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 14 (printed)
+88% to 89%	5	2	2	7	=SUM(B7:E7)	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 14 (printed)
+Below 88%	3	0	0	3	=SUM(B8:E8)	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 14 (printed)
+Column total	=SUM(B4:B8)	=SUM(C4:C8)	=SUM(D4:D8)	=SUM(E4:E8)	=SUM(F4:F8)	Calculation
+
+Chart type	Heatmap (5 x 4), number of metros
+Axes	Rows: occupancy band; columns: construction as % of inventory
+Series colors	Color scale light grey (0) to green to near-black (22)
+Source	NIC MAP
+Accuracy	Exact: all values printed

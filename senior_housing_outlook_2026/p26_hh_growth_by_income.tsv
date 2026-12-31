@@ -1,0 +1,14 @@
+Page 26: The Wealthiest Cohorts of 75+ Households Are Set to Grow the Fastest (2026-2031)
+
+Household income	Growth index: age 75-84	Growth index: age 85+	Share of 75+ HH (CY)	All income brackets	Printed label: 75-84	Printed label: 85+	Printed label: share	Source
+$1k - $35k	0.44	0.44	34.9%	1	0.4	0.4	35%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 26 (partly read from chart: Growth index: age 75-84; Growth index: age 85+; Share of 75+ HH (CY))
+$35k - $50k	0.47	0.5	13.5%	1	0.5	0.5	14%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 26 (partly read from chart: Growth index: age 75-84; Growth index: age 85+; Share of 75+ HH (CY))
+$50k - $100k	0.91	1.05	26.3%	1	0.9	1.1	26%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 26 (partly read from chart: Growth index: age 75-84; Growth index: age 85+; Share of 75+ HH (CY))
+$100k - $200k	1.59	1.96	16.8%	1	1.6	2	17%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 26 (partly read from chart: Growth index: age 75-84; Growth index: age 85+; Share of 75+ HH (CY))
+$200k+	2.91	3.62	8.4%	1	2.9	3.6	8%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 26 (partly read from chart: Growth index: age 75-84; Growth index: age 85+; Share of 75+ HH (CY))
+
+Chart type	Clustered column + wide translucent column on secondary axis
+Axes	Index 0.0x to about 4.2x (left); share 0% to 60% (right)
+Series colors	75-84 #062027; 85+ #4FC3F7; share pale orange, about 35% opacity; dashed line at 1.0x
+Source	Claritas Pop-Facts, March 2026. CY = 2026, FY = 2031
+Accuracy	Index +/-0.01x; share +/-0.1 pt (printed labels are rounded)

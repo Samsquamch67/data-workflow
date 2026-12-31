@@ -1,0 +1,15 @@
+Page 21: NCREIF Annualized Total Returns by Property Type (Period Ending 12/31/2025)
+
+Horizon	Expanded NPI	Hotel	Industrial	Office	Residential	Retail	Self Storage	Senior Housing	Source
+One Year	4.9%	4.0%	4.5%	3.4%	5.3%	6.8%	6.3%	10.6%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 21 (partly read from chart: Expanded NPI; Hotel; Industrial; Office; Residential; Retail; Self Storage)
+Three Years	-0.8%	6.9%	1.0%	-7.3%	-0.3%	3.7%	2.1%	3.6%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 21 (partly read from chart: Expanded NPI; Hotel; Industrial; Office; Residential; Retail; Self Storage)
+Five Years	3.9%	7.2%	11.0%	-3.8%	5.0%	3.6%	10.2%	3.4%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 21 (partly read from chart: Expanded NPI; Hotel; Industrial; Office; Residential; Retail; Self Storage)
+Ten Years	4.9%	2.6%	11.9%	0.8%	5.2%	2.8%	10.2%	5.7%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 21 (partly read from chart: Expanded NPI; Hotel; Industrial; Office; Residential; Retail; Self Storage)
+Fifteen Years	7.3%	5.1%	12.3%	4.3%	7.3%	6.2%	13.7%	8.4%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 21 (partly read from chart: Expanded NPI; Hotel; Industrial; Office; Residential; Retail; Self Storage)
+Twenty Years	6.4%	4.5%	9.8%	4.2%	6.2%	5.8%	10.9%	8.5%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 21 (partly read from chart: Expanded NPI; Hotel; Industrial; Office; Residential; Retail; Self Storage)
+
+Chart type	Clustered column, 8 series
+Axes	From -10% to 14%, step 2%
+Series colors	NPI #062027; Hotel #2B5F7A; Industrial #3B7DA8; Office #5C9BC0; Residential #7AB2D1; Retail #A0AFB7; Self Storage #C1C8CB; Senior Housing #EC5B18
+Source	NCREIF Property Index
+Accuracy	Senior Housing exact (printed); others resolve to 0.1 pt

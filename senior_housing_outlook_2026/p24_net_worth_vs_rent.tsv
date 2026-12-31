@@ -1,0 +1,13 @@
+Page 24: Consumer Finances: Median Income & Net Worth vs. Senior Housing Rent
+
+Survey year	Median net worth 65-74 HH ($K)	Median net worth 75+ HH ($K)	Median income 75+ HH ($K)	CPI-adjusted SH annual rent ($K)	Source
+1998	292	251	32		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 24 (printed)
+2007	375	334	36	57	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 24 (printed)
+2016	302	357	53	60	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 24 (printed)
+2025	432	505	66.8	65.5	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 24 (printed)
+
+Chart type	Clustered column + line with markers
+Axes	$0K to about $530K
+Series colors	65-74 net worth #4FC3F7; 75+ net worth #062027; 75+ income #F6A623; rent line #EC5B18
+Source	Federal Reserve Survey of Consumer Finances, 2025 release (median, 2025 dollars); NIC MAP; FRED CPI-U. 2007 rent uses 4Q2007 Primary Markets; 1998 predates NIC MAP rent data
+Accuracy	Printed values, rounded to $1K; 2025 income ($66.8K) and rent ($65.5K) are from the text

@@ -1,0 +1,20 @@
+Page 27: Annual Units Required to Maintain 90% Occupancy | National Senior Housing, 2025-2035
+
+Year	Annual units required	Aggregate new units needed	80+ pop growth (YoY)	Current development pace	Highest annual inventory growth, 21st century	Source
+2025	59939	59939	3.3%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+2026	59081	119019	3.1%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+2027	141446	260465	7.3%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+2028	111027	371492	5.3%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+2029	104592	476084	4.8%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+2030	99999	576083	4.4%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+2031	101861	677944	4.3%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+2032	104761	782705	4.2%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+2033	104598	887303	4.0%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+2034	106486	993788	3.9%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+2035	106484	1100273	3.8%	10445	56145	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 27 (printed)
+
+Chart type	Overlapped columns (annual in front of aggregate) + line on secondary axis + 2 reference lines
+Axes	Units 0 to 1,300,000 (left); growth 0% to about 9.3% (right)
+Series colors	Annual #C8C8C8; aggregate #7A7A7A; growth line #EC5B18; pace #1E90FF; record #B03FA5. The 2025 aggregate has no separate label; it equals the annual figure.
+Source	NIC MAP; U.S. Census Bureau
+Accuracy	Exact: all values printed

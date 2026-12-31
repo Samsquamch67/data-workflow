@@ -1,0 +1,35 @@
+Page 5: 80+ Demographic Growth Rates | Census Bureau Projections 2025-2050
+
+Year	Dark segment: prior cumulative (bottom of stack)	Cumulative new 80+ since 2023 (top of stack)	80+ pop YoY increase (top segment)	80+ pop % increase vs. 2023	Printed % label	Source
+2025	=C4-D4	1600000	470091	7.0%	7%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (partly read from chart: 80+ pop % increase vs. 2023)
+2026	=C5-D5	2058000	469000	10.4%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2027	=C6-D6	3152000	1094000	18.5%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2028	=C7-D7	4038000	886000	24.8%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2029	=C8-D8	4845000	808000	30.7%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2030	=C9-D9	5650000	784277	36.4%	36%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (partly read from chart: 80+ pop % increase vs. 2023)
+2031	=C10-D10	6434000	808000	42.2%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2032	=C11-D11	7268000	834000	48.2%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2033	=C12-D12	8075000	808000	54.2%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2034	=C13-D13	8909000	834000	60.2%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2035	=C14-D14	9760000	835144	66.3%	66%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (partly read from chart: 80+ pop % increase vs. 2023)
+2036	=C15-D15	10550000	808000	72.1%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2037	=C16-D16	11384000	834000	78.2%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2038	=C17-D17	12191000	808000	84.1%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2039	=C18-D18	12920000	729000	89.4%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2040	=C19-D19	13640000	707066	94.5%	95%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (partly read from chart: 80+ pop % increase vs. 2023)
+2041	=C20-D20	14327000	703000	99.5%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2042	=C21-D21	14926000	599000	103.9%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2043	=C22-D22	15395000	469000	107.8%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2044	=C23-D23	15916000	521000	111.1%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2045	=C24-D24	16280000	344394	113.7%	114%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (partly read from chart: 80+ pop % increase vs. 2023)
+2046	=C25-D25	16463000	182000	115.1%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2047	=C26-D26	16593000	130000	115.9%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2048	=C27-D27	16645000	52000	116.5%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2049	=C28-D28	16776000	130000	117.3%		NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (read from chart)
+2050	=C29-D29	16970000	195053	118.7%	119%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 5 (partly read from chart: 80+ pop % increase vs. 2023)
+
+Chart type	Stacked column (no gap) + line on secondary axis
+Axes	Columns 0 to 18,000,000 (right); line 0% to 140% (left)
+Series colors	Dark segment #062027 (near-black); YoY segment #114C63 (teal); line #EC5B18 (orange). Stack columns B and D.
+Source	U.S. Census Bureau
+Accuracy	Population bars +/-13,000 people; YoY bars +/-26,000; line +/-0.2 pts

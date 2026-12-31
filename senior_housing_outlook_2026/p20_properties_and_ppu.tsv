@@ -1,0 +1,25 @@
+Page 20: Senior Housing Properties Sold & Price Per Unit
+
+Year	Properties sold	Price per unit index (2019 = 100)	Printed index label	Source
+2010	383	50.3	50	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2011	666	96.9	97	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2012	518	75	75	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2013	739	105.7	106	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2014	668	98.1	98	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2015	759	93.9	94	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2016	527	102.3	102	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2017	637	95.7	96	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2018	711	102.4	102	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2019	574	100	100	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (printed)
+2020	335	94.9	95	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2021	645	96.1	96	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2022	465	95.3	95	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2023	771	59	59	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2024	1025	73.1	73	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+2025	1094	92.8	93	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 20 (partly read from chart: Price per unit index (2019 = 100))
+
+Chart type	Column + line with markers on secondary axis
+Axes	Columns 0 to 1,400 (left); index 40 to 120 (right)
+Series colors	Columns #062027 (near-black); line #EC5B18 (orange)
+Source	NIC MAP; PPU reflects confirmed sale prices only
+Accuracy	Properties exact (printed); index +/-0.2 (printed labels are whole numbers)

@@ -1,0 +1,25 @@
+Page 15: AMR Spread Between Top- and Bottom-Rate Tiers | Majority IL vs. Majority AL, Primary Markets
+
+Quarter	Majority IL	Majority AL	Source
+4Q2010	112.9%	107.5%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2011	113.0%	108.1%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2012	115.5%	107.0%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2013	118.3%	107.2%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2014	115.9%	103.1%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2015	114.4%	102.2%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2016	111.3%	105.4%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2017	112.6%	103.5%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2018	114.2%	102.0%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2019	115.3%	105.4%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (partly read from chart: Majority AL)
+4Q2020	119.0%	107.2%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (partly read from chart: Majority AL)
+4Q2021	118.8%	107.5%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2022	121.3%	114.1%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2023	127.7%	112.7%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2024	132.5%	110.5%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (read from chart)
+4Q2025	141.6%	109.0%	NIC MAP, Senior Housing Market Outlook, 2nd ed. (2026), p. 15 (printed)
+
+Chart type	Line, 2 series
+Axes	50% to 150%, step 25%
+Series colors	IL #062027 (near-black); AL #EC5B18 (orange). Markers and callouts on 4Q2019, 4Q2020, 4Q2025.
+Source	NIC MAP. AMR spread = (top tier - bottom tier) / bottom tier; 4Q each year
+Accuracy	Within 0.1 pt, calibrated to the four printed points
