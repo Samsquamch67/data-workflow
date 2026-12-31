@@ -1,0 +1,39 @@
+What the 2Q26 Transaction Monitor adds
+Source: NIC MAP Transaction Monitor Report, 2Q26. Properties sold, Primary + Secondary markets, senior housing and nursing care. Collected through July 8, 2026.
+Orange = segment not labeled in the report, measured from the chart (+/-3 properties).
+
+By property type (p. 3)	2018	2019	2020	2021	2022	2023	2024	2025	1H26
+Majority IL	43	43	34	141	31	41	124	151	33
+Majority AL	184	127	89	143	144	290	339	477	138
+Majority nursing care	335	215	152	247	287	302	301	440	47
+Senior housing (IL + AL)	=B6+B7	=C6+C7	=D6+D7	=E6+E7	=F6+F7	=G6+G7	=H6+H7	=I6+I7	=J6+J7
+
+By year opened (p. 10)	2018	2019	2020	2021	2022	2023	2024	2025	1H26
+Before 1990	283	196	137	263	228	256	285	396	41
+1990s	186	114	80	147	111	127	160	228	28
+2000s	86	65	53	109	59	86	123	161	44
+2010s	3	6	3	6	47	114	139	185	73
+2020s	0	0	0	0	12	41	50	84	28
+Opened 2000 or later	=SUM(B14:B16)	=SUM(C14:C16)	=SUM(D14:D16)	=SUM(E14:E16)	=SUM(F14:F16)	=SUM(G14:G16)	=SUM(H14:H16)	=SUM(I14:I16)	=SUM(J14:J16)	Almost no 2010s buildings show before 2022, so early years look incomplete. I use 2023-25.
+  as % of all sales	=B17/SUM(B12:B16)	=C17/SUM(C12:C16)	=D17/SUM(D12:D16)	=E17/SUM(E12:E16)	=F17/SUM(F12:F16)	=G17/SUM(G12:G16)	=H17/SUM(H12:H16)	=I17/SUM(I12:I16)	=J17/SUM(J12:J16)
+
+By size (p. 9)	2018	2019	2020	2021	2022	2023	2024	2025	1H26
+Under 100 units	208	155	101	175	171	286	333	467	100
+100-199 units	294	196	130	290	263	276	347	502	93
+200+ units	53	31	44	60	22	60	76	85	22
+
+By seller status (p. 5)	2018	2019	2020	2021	2022	2023	2024	2025	1H26
+For-profit	519	355	248	477	427	547	674	969	207
+Not-for-profit	43	30	27	54	35	86	90	99	11	2018-22 and 1H26: page 2 total less for-profit
+
+What it does to the model: 2023-25 combined
+Senior housing properties sold	=SUM(G9:I9)
+Opened 2000 or later, all types	=SUM(G17:I17)
+Share of nursing sales opened 2000 or later	10.00%	Assumption: the report does not cross age with type. At 0% the result is 69%; at 20% it is 54%.
+Senior housing sales opened 2000 or later, share	=(B31-SUM(G8:I8)*B32)/B30	Replaces my 57%, which came from the age of the stock
+Average units: under 100 / 100-199 / 200+	65	140	260	Assumptions
+Share of units sold in 100+ unit buildings, all types	=(SUM(G22:I22)*C34+SUM(G23:I23)*D34)/(SUM(G21:I21)*B34+SUM(G22:I22)*C34+SUM(G23:I23)*D34)	Supports the 75% I assumed for 80+ units
+Average price, opened 2000 or later, 1H26	=(J14*199000+J15*216000+J16*213000)/J17	p. 10: 2000s $199K, 2010s $216K, 2020s $213K. New buildings trade in the low $200,000s.
+Senior housing sales, 2018-25 average as % of 2025	=AVERAGE(B9:I9)/I9	Outlook data gives 60% on the same basis (2010-25 average / 2025)
+
+1H26 is not a slowdown signal: the 3Q26 sales report shows about $11B closed in the first half. This report was cut on July 8 and was still filling in.

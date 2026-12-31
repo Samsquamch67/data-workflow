@@ -1,0 +1,63 @@
+Inputs
+Type NIC MAP figures in the yellow column. "In use" takes that figure when there is one, otherwise the estimate.
+
+Input	Estimate	NIC override	In use	Basis	Source and method
+National stock (properties with 25+ units)
+Independent living units	561700		=IF(C6="",B6,C6)	Published	NIC MAP, 4Q25, in NCREIF white paper slides, Sept 2026
+Assisted living units	731100		=IF(C7="",B7,C7)	Published	Same
+Memory care units	84200		=IF(C8="",B8,C8)	Published	Same
+CCRC / life plan units	619000		=IF(C9="",B9,C9)	Published	Same
+Less: nursing beds inside those communities	143500		=IF(C10="",B10,C10)	Derived	NIC, 4Q23: 1,964,100 units by community type less 1,820,600 units in its ownership table (excludes nursing). Held flat to 4Q25.
+National IL, AL and MC units	=($D$6+$D$7+$D$8+$D$9-$D$10)		=IF(C11="",B11,C11)	Derived	Sum of the lines above
+Units by market tier
+Primary: units under construction, 3Q26	16159		=IF(C13="",B13,C13)	Published	NIC MAP blog, Oct 15, 2026
+Primary: construction as % of inventory	2.30%		=IF(C14="",B14,C14)	Published	Same. Rounded in the source, so the result below is good to about +/-15,000 units.
+Primary (31 metros)	=$D$13/$D$14		=IF(C15="",B15,C15)	Derived	Units under construction divided by share of inventory
+Primary + Secondary: rolling 4-quarter starts, 4Q25	9540		=IF(C16="",B16,C16)	Read from chart	NIC MAP outlook, p. 11
+Primary + Secondary: same starts as % of inventory	0.881%		=IF(C17="",B17,C17)	Read from chart	NIC MAP outlook, p. 11: 0.131% + 0.319% + 0.192% + 0.239%
+Primary + Secondary (99 metros)	=$D$16/$D$17		=IF(C18="",B18,C18)	Derived	Starts divided by share of inventory
+Secondary (68 metros)	=$D$18-$D$15		=IF(C19="",B19,C19)	Derived	99-metro total less Primary
+Share of U.S. supply in NIC's 214 metros	85.00%		=IF(C20="",B20,C20)	Published	NIC press release, 2026 ("approximately 85%")
+Tertiary (41 Additional + 74 new metros)	=$D$11*$D$20-$D$18		=IF(C21="",B21,C21)	Derived	214-metro total less Primary and Secondary. The softest number here: a 5-point change in the 85% moves it by about 93,000 units.
+Non-covered assisted living
+AL and MC share of units outside the 214 metros	=($D$7+$D$8)/($D$6+$D$7+$D$8+$D$9)		=IF(C23="",B23,C23)	Assumption	National share of units in AL- and MC-majority communities. IL and CCRC units outside the 214 metros are left out.
+AL with 25+ units outside the 214 metros	=$D$11*(1-$D$20)*$D$23		=IF(C24="",B24,C24)	Derived	National units x 15% x AL share
+Licensed AL communities, all sizes	31415		=IF(C25="",B25,C25)	Published	CDC/NCHS NPALS 2025. AHCA/NCAL counts 41,465, so this is the lower of two public counts.
+Share with 4-10 beds	42.10%		=IF(C26="",B26,C26)	Published	CDC/NCHS NPALS 2025
+Share with 11-25 beds	14.40%		=IF(C27="",B27,C27)	Published	CDC/NCHS NPALS 2025
+Average beds, 4-10 bed homes	6		=IF(C28="",B28,C28)	Assumption	Many states license homes at six beds
+Average beds, 11-25 bed homes	17		=IF(C29="",B29,C29)	Assumption	Near the middle of the range
+Small AL (4-25 beds)	=$D$25*($D$26*$D$28+$D$27*$D$29)		=IF(C30="",B30,C30)	Derived	Homes x share x average beds; one bed counted as one unit
+Ownership
+Not-for-profit share, NIC-covered tiers	28.00%		=IF(C32="",B32,C32)	Published	NIC ownership table (517,574 of 1,820,600 units), applied evenly to each tier
+Not-for-profit share, non-covered AL 25+ units	17.40%		=IF(C33="",B33,C33)	Published	CDC/NCHS NPALS 2022, all residential care communities
+Not-for-profit share, small AL	13.00%		=IF(C34="",B34,C34)	Published	CDC/NCHS 2014: 87% of 4-25 bed communities are for-profit; 13% treats all others as not-for-profit
+Public-owner share, Primary	25.00%		=IF(C35="",B35,C35)	Assumption	Split by tier is mine, set so the national total ties to the ASHA 50 (see Checks)
+Public-owner share, Secondary	20.00%		=IF(C36="",B36,C36)	Assumption	Split by tier is mine, set so the national total ties to the ASHA 50 (see Checks)
+Public-owner share, Tertiary	17.00%		=IF(C37="",B37,C37)	Assumption	Split by tier is mine, set so the national total ties to the ASHA 50 (see Checks)
+Public-owner share, non-covered AL 25+ units	10.00%		=IF(C38="",B38,C38)	Assumption	Split by tier is mine, set so the national total ties to the ASHA 50 (see Checks)
+Public-owner share, small AL	0.00%		=IF(C39="",B39,C39)	Assumption	Too small for public owners
+Pricing
+Average price per unit	209595		=IF(C41="",B41,C41)	Published	NIC MAP 3Q26 sales report, p. 3, past 12 months
+Price vs. average: Primary	1.15		=IF(C42="",B42,C42)	Assumption	No public price by tier. Set so covered tiers average close to $210,000.
+Price vs. average: Secondary	0.95		=IF(C43="",B43,C43)	Assumption	No public price by tier. Set so covered tiers average close to $210,000.
+Price vs. average: Tertiary	0.75		=IF(C44="",B44,C44)	Assumption	No public price by tier. Set so covered tiers average close to $210,000.
+Price vs. average: non-covered AL 25+ units	0.55		=IF(C45="",B45,C45)	Assumption	No public price by tier. Set so covered tiers average close to $210,000.
+Price vs. average: small AL	0.45		=IF(C46="",B46,C46)	Assumption	No public price by tier. Set so covered tiers average close to $210,000.
+Property age
+Units under 10 years old	29.80%		=IF(C48="",B48,C48)	Read from chart	NIC MAP outlook, p. 13, 4Q25 (3.4% + 26.4%)
+Units 10 to 25 years old	27.20%		=IF(C49="",B49,C49)	Read from chart	Same (12.1% + 15.1%)
+Units over 25 years old	=1-$D$48-$D$49		=IF(C50="",B50,C50)	Read from chart	Same
+Price vs. tier average: under 10 years	1.45		=IF(C51="",B51,C51)	Assumption	Rescaled in Vintage so the weighted average is 1.0
+Price vs. tier average: 10 to 25 years	1.05		=IF(C52="",B52,C52)	Assumption	Rescaled in Vintage so the weighted average is 1.0
+Price vs. tier average: over 25 years	0.66		=IF(C53="",B53,C53)	Assumption	Rescaled in Vintage so the weighted average is 1.0
+Deal flow
+Transaction volume, trailing 4 quarters ($B)	21.5464		=IF(C55="",B55,C55)	Published	NIC MAP 3Q26 sales report, p. 3, senior housing
+Transaction volume, 2025 ($B)	15.1		=IF(C56="",B56,C56)	Published	NIC MAP outlook, p. 19
+Properties sold, 2025	1094		=IF(C57="",B57,C57)	Published	NIC MAP outlook, p. 20
+NIC-tracked communities, 25+ units	15200		=IF(C58="",B58,C58)	Published	NIC MAP 4Q25 (3,500 IL + 8,200 AL + 1,600 MC + 1,900 CCRC)
+Public buyers, share of volume: 2025 market (reference)	32.00%		=IF(C59="",B59,C59)	Published	JLL Spring 2026 survey, 2025 volume (seniors housing and care)
+Public buyers, share of volume: JLL 2026 deals (reference)	60.00%		=IF(C60="",B60,C60)	Published	JLL seniors team via Bisnow, Oct 2026: share of its own 2026 deals, not the whole market
+Pool additions
+Older private units upgraded into the pool each year	1.00%		=IF(C62="",B62,C62)	Assumption	Share of private units over 25 years old
+Not-for-profit units sold into the pool each year	2.00%		=IF(C63="",B63,C63)	Assumption	Share of not-for-profit units under 25 years old. Raised from 1%: NIC shows about 90 not-for-profit sales a year in 2023-25, or 9-14% of deals.

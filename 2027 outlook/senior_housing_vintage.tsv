@@ -1,0 +1,12 @@
+Private for-profit pool by property age
+Separates core, core-plus and value-add. Age mix is the national mix (NIC MAP outlook, p. 13), applied to every tier.
+
+Tier	Private units	Under 10 yrs: units	10 to 25 yrs: units	Over 25 yrs: units	Under 10 yrs ($B)	10 to 25 yrs ($B)	Over 25 yrs ($B)	Total ($B)
+Primary	330205.6522	98401.2843	89815.9374	141988.4304	34.3397	22.6971	22.5541	=SUM(F5:H5)
+Secondary	197753.4876	58930.5393	53788.9486	85033.9997	16.9888	11.2289	11.1581	=SUM(F6:H6)
+Tertiary	270470.5377	80600.2202	73567.9863	116302.3312	18.3441	12.1247	12.0482	=SUM(F7:H7)
+NIC-covered total	=SUM(B5:B7)	=SUM(C5:C7)	=SUM(D5:D7)	=SUM(E5:E7)	=SUM(F5:F7)	=SUM(G5:G7)	=SUM(H5:H7)	=SUM(I5:I7)
+Share of total		=C8/$B$8	=D8/$B$8	=E8/$B$8	=F8/$I$8	=G8/$I$8	=H8/$I$8
+
+Rough strategy fit: under 10 years = core; 10 to 25 = core-plus; over 25 = value-add or repositioning.
+Non-covered AL is left out because no age data is public for it.

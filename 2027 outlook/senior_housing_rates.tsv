@@ -1,0 +1,112 @@
+Are higher rates pushing leveraged buyers out?
+Senior housing buyers, 10-year Treasury yield and what each buyer can afford to pay.
+
+A. Yields, volume and institutional buyers	2018	2019	2020	2021	2022	2023	2024	2025	2026
+10-year Treasury, annual average	2.91%	2.14%	0.89%	1.45%	2.95%	3.96%	4.21%	4.29%	4.58%	2026 through December 11. It was 5.13% on December 31, 2026 and 4.18% a year earlier.
+Senior housing volume ($M, NIC)	9200	12070	6050	11950	7200	6660	11360	16630	21226.6667	2026 is nine months, annualized
+Institutional buyers: bought ($M)						3900	4100	5500	5000	Includes nursing care. MSCI puts most private equity funds in this group.
+Institutional buyers: sold ($M)						4600	5700	7700	8466.6667
+Institutional buyers: net sold ($M)						=G8-G7	=H8-H7	=I8-I7	=J8-J7
+Institutional share of purchases						32.10%	25.50%	21.80%	18.20%	NIC MAP 3Q26 sales report, p. 4
+Public share of purchases						8.30%	21.90%	30.20%	27.00%	Same. Likely understated in 2026: NIC credits REITs with less than half of what they report.
+Private share of purchases						55.20%	47.40%	44.50%	52.20%	Same. Includes small owners and, probably, some REIT deals logged under LLC names.
+
+B. The cushion has gone	Average since 2008	4Q25	Today
+Senior housing cap rate		6.20%	6.20%	JLL, 4Q25 average, held flat for today. Chilton reports REIT acquisition cap rates 10-30 bps higher since October.
+10-year Treasury		=C15-C17	5.13%	Today: December 31, 2026
+Spread over the 10-year	4.16%	2.10%	=D15-D16	JLL Research for the first two
+10-year agency loan rate		=C16+D18-D16	=AVERAGE(0.062,0.066)	Today: quotes of 6.2%-6.6%, week of December 7. 4Q25 applies the same spread.
+Cap rate less loan rate		=C15-C18	=D15-D18	Below zero means debt lowers the return in year one
+
+C. What each buyer can pay	Leveraged fund	Public REIT
+Loan to value	65.00%	25.00%	Fund: typical bank and agency range is 60-75%. REIT: assumption.
+Loan spread over the 10-year	=D18-D16	1.00%	Fund: from section B. REIT: assumption for unsecured debt.
+Target return on equity a year	15.00%	9.00%	Assumptions, held constant as rates move
+Income growth a year	6.00%	6.00%	Assumption: 4.6% rent growth (NIC, 3Q26) plus some margin gain
+Exit cap rate	6.20%	6.20%	Assumption: same as today
+Hold, years	5	5
+
+10-year Treasury yield	1.50%	2.50%	3.50%	4.29%	4.75%	5.13%	5.50%	6.00%
+Fund: loan rate	=B29+$B$23	=C29+$B$23	=D29+$B$23	=E29+$B$23	=F29+$B$23	=G29+$B$23	=H29+$B$23	=I29+$B$23
+Fund: year-one cash yield at a 6.2% cap rate	=(0.062-$B$22*B30)/(1-$B$22)	=(0.062-$B$22*C30)/(1-$B$22)	=(0.062-$B$22*D30)/(1-$B$22)	=(0.062-$B$22*E30)/(1-$B$22)	=(0.062-$B$22*F30)/(1-$B$22)	=(0.062-$B$22*G30)/(1-$B$22)	=(0.062-$B$22*H30)/(1-$B$22)	=(0.062-$B$22*I30)/(1-$B$22)		Interest only
+Lowest cap rate the fund can pay and still hit its target	=1/((((1-((1+$B$25)/(1+$B$24))^5)/($B$24-$B$25))+(1+$B$25)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(B29+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+$B$25)/(1+$B$24))^5)/($B$24-$B$25))+(1+$B$25)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(C29+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+$B$25)/(1+$B$24))^5)/($B$24-$B$25))+(1+$B$25)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(D29+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+$B$25)/(1+$B$24))^5)/($B$24-$B$25))+(1+$B$25)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(E29+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+$B$25)/(1+$B$24))^5)/($B$24-$B$25))+(1+$B$25)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(F29+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+$B$25)/(1+$B$24))^5)/($B$24-$B$25))+(1+$B$25)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(G29+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+$B$25)/(1+$B$24))^5)/($B$24-$B$25))+(1+$B$25)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(H29+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+$B$25)/(1+$B$24))^5)/($B$24-$B$25))+(1+$B$25)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(I29+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))
+Lowest cap rate the REIT can pay and still hit its target	=1/((((1-((1+$C$25)/(1+$C$24))^5)/($C$24-$C$25))+(1+$C$25)^5/$C$26/(1+$C$24)^5)/(1-$C$22+$C$22*(B29+$C$23)*((1-(1+$C$24)^-5)/$C$24)+$C$22/(1+$C$24)^5))	=1/((((1-((1+$C$25)/(1+$C$24))^5)/($C$24-$C$25))+(1+$C$25)^5/$C$26/(1+$C$24)^5)/(1-$C$22+$C$22*(C29+$C$23)*((1-(1+$C$24)^-5)/$C$24)+$C$22/(1+$C$24)^5))	=1/((((1-((1+$C$25)/(1+$C$24))^5)/($C$24-$C$25))+(1+$C$25)^5/$C$26/(1+$C$24)^5)/(1-$C$22+$C$22*(D29+$C$23)*((1-(1+$C$24)^-5)/$C$24)+$C$22/(1+$C$24)^5))	=1/((((1-((1+$C$25)/(1+$C$24))^5)/($C$24-$C$25))+(1+$C$25)^5/$C$26/(1+$C$24)^5)/(1-$C$22+$C$22*(E29+$C$23)*((1-(1+$C$24)^-5)/$C$24)+$C$22/(1+$C$24)^5))	=1/((((1-((1+$C$25)/(1+$C$24))^5)/($C$24-$C$25))+(1+$C$25)^5/$C$26/(1+$C$24)^5)/(1-$C$22+$C$22*(F29+$C$23)*((1-(1+$C$24)^-5)/$C$24)+$C$22/(1+$C$24)^5))	=1/((((1-((1+$C$25)/(1+$C$24))^5)/($C$24-$C$25))+(1+$C$25)^5/$C$26/(1+$C$24)^5)/(1-$C$22+$C$22*(G29+$C$23)*((1-(1+$C$24)^-5)/$C$24)+$C$22/(1+$C$24)^5))	=1/((((1-((1+$C$25)/(1+$C$24))^5)/($C$24-$C$25))+(1+$C$25)^5/$C$26/(1+$C$24)^5)/(1-$C$22+$C$22*(H29+$C$23)*((1-(1+$C$24)^-5)/$C$24)+$C$22/(1+$C$24)^5))	=1/((((1-((1+$C$25)/(1+$C$24))^5)/($C$24-$C$25))+(1+$C$25)^5/$C$26/(1+$C$24)^5)/(1-$C$22+$C$22*(I29+$C$23)*((1-(1+$C$24)^-5)/$C$24)+$C$22/(1+$C$24)^5))
+Fund: price it can pay vs. the 2025 average yield (4.29%)	=$E$32/B32-1	=$E$32/C32-1	=$E$32/D32-1	=$E$32/E32-1	=$E$32/F32-1	=$E$32/G32-1	=$E$32/H32-1	=$E$32/I32-1
+REIT: price it can pay vs. the 2025 average yield (4.29%)	=$E$33/B33-1	=$E$33/C33-1	=$E$33/D33-1	=$E$33/E33-1	=$E$33/F33-1	=$E$33/G33-1	=$E$33/H33-1	=$E$33/I33-1
+
+Higher rates also shrink the loan
+Annual payment per $1 of loan, 30-year schedule	=-PMT(B30/12,360,1)*12	=-PMT(C30/12,360,1)*12	=-PMT(D30/12,360,1)*12	=-PMT(E30/12,360,1)*12	=-PMT(F30/12,360,1)*12	=-PMT(G30/12,360,1)*12	=-PMT(H30/12,360,1)*12	=-PMT(I30/12,360,1)*12
+Largest loan to value at 1.4x coverage and a 6.2% cap rate	=MIN(0.75,0.062/(1.4*B38))	=MIN(0.75,0.062/(1.4*C38))	=MIN(0.75,0.062/(1.4*D38))	=MIN(0.75,0.062/(1.4*E38))	=MIN(0.75,0.062/(1.4*F38))	=MIN(0.75,0.062/(1.4*G38))	=MIN(0.75,0.062/(1.4*H38))	=MIN(0.75,0.062/(1.4*I38))		Yields as in row 29. Agency lenders want 1.30x-1.45x coverage and stop near 75%.
+
+The fund needs growth: lowest cap rate it can pay, by income growth	2%	3%	4%	5%	6%	7%
+10-year at 4.29% (2025 average)	=1/((((1-((1+0.02)/(1+$B$24))^5)/($B$24-0.02))+(1+0.02)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0429+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+0.03)/(1+$B$24))^5)/($B$24-0.03))+(1+0.03)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0429+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+0.04)/(1+$B$24))^5)/($B$24-0.04))+(1+0.04)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0429+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+0.05)/(1+$B$24))^5)/($B$24-0.05))+(1+0.05)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0429+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+0.06)/(1+$B$24))^5)/($B$24-0.06))+(1+0.06)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0429+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+0.07)/(1+$B$24))^5)/($B$24-0.07))+(1+0.07)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0429+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))
+10-year at 5.13% (today)	=1/((((1-((1+0.02)/(1+$B$24))^5)/($B$24-0.02))+(1+0.02)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0513+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+0.03)/(1+$B$24))^5)/($B$24-0.03))+(1+0.03)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0513+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+0.04)/(1+$B$24))^5)/($B$24-0.04))+(1+0.04)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0513+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+0.05)/(1+$B$24))^5)/($B$24-0.05))+(1+0.05)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0513+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+0.06)/(1+$B$24))^5)/($B$24-0.06))+(1+0.06)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0513+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))	=1/((((1-((1+0.07)/(1+$B$24))^5)/($B$24-0.07))+(1+0.07)^5/$B$26/(1+$B$24)^5)/(1-$B$22+$B$22*(0.0513+$B$23)*((1-(1+$B$24)^-5)/$B$24)+$B$22/(1+$B$24)^5))				Above 6.2% means the fund is outbid at the market cap rate
+
+D. Does volume follow rates? 59 quarters, 1Q12 to 3Q26	Correlation
+Volume vs. 10-year yield, same quarter	=CORREL(B54:B112,C54:C112)	Positive: volume is highest now, when yields are too
+Volume growth vs. change in yield, year over year, same quarter	=CORREL(D58:D112,E58:E112)	No relationship
+Volume growth vs. change in yield two quarters earlier	=CORREL(D60:D112,E58:E110)	No relationship
+Volume growth vs. change in yield four quarters earlier	=CORREL(D62:D112,E58:E108)	No relationship
+Rates have changed who buys more than how much trades. Buyer mix is only available for 2023-26, too few points to regress.
+
+Quarterly data
+Quarter	Volume ($M)	10-year (avg of month-ends)	Volume, year over year	Yield change, year over year
+1Q2012	850	2.01%
+2Q2012	1270	1.74%
+3Q2012	1310	1.58%
+4Q2012	4550	1.71%
+1Q2013	2780	1.93%	=B58/B54-1	=C58-C54
+2Q2013	1310	2.13%	=B59/B55-1	=C59-C55
+3Q2013	3980	2.67%	=B60/B56-1	=C60-C56
+4Q2013	3760	2.79%	=B61/B57-1	=C61-C57
+1Q2014	1730	2.69%	=B62/B58-1	=C62-C58
+2Q2014	2840	2.56%	=B63/B59-1	=C63-C59
+3Q2014	6880	2.48%	=B64/B60-1	=C64-C60
+4Q2014	2640	2.23%	=B65/B61-1	=C65-C61
+1Q2015	3520	1.87%	=B66/B62-1	=C66-C62
+2Q2015	5010	2.17%	=B67/B63-1	=C67-C63
+3Q2015	2400	2.16%	=B68/B64-1	=C68-C64
+4Q2015	3540	2.21%	=B69/B65-1	=C69-C65
+1Q2016	1390	1.82%	=B70/B66-1	=C70-C66
+2Q2016	1630	1.72%	=B71/B67-1	=C71-C67
+3Q2016	2640	1.55%	=B72/B68-1	=C72-C68
+4Q2016	2090	2.22%	=B73/B69-1	=C73-C69
+1Q2017	3960	2.40%	=B74/B70-1	=C74-C70
+2Q2017	1230	2.27%	=B75/B71-1	=C75-C71
+3Q2017	3100	2.25%	=B76/B72-1	=C76-C72
+4Q2017	1250	2.40%	=B77/B73-1	=C77-C73
+1Q2018	2680	2.78%	=B78/B74-1	=C78-C74
+2Q2018	1710	2.88%	=B79/B75-1	=C79-C75
+3Q2018	2190	2.96%	=B80/B76-1	=C80-C76
+4Q2018	2620	2.95%	=B81/B77-1	=C81-C77
+1Q2019	2190	2.59%	=B82/B78-1	=C82-C78
+2Q2019	2600	2.22%	=B83/B79-1	=C83-C79
+3Q2019	3520	1.73%	=B84/B80-1	=C84-C80
+4Q2019	3760	1.80%	=B85/B81-1	=C85-C81
+1Q2020	2460	1.11%	=B86/B82-1	=C86-C82
+2Q2020	670	0.65%	=B87/B83-1	=C87-C83
+3Q2020	1350	0.65%	=B88/B84-1	=C88-C84
+4Q2020	1570	0.88%	=B89/B85-1	=C89-C85
+1Q2021	2150	1.43%	=B90/B86-1	=C90-C86
+2Q2021	2090	1.56%	=B91/B87-1	=C91-C87
+3Q2021	5110	1.35%	=B92/B88-1	=C92-C88
+4Q2021	2600	1.50%	=B93/B89-1	=C93-C89
+1Q2022	1370	1.98%	=B94/B90-1	=C94-C90
+2Q2022	2310	2.91%	=B95/B91-1	=C95-C91
+3Q2022	1430	3.22%	=B96/B92-1	=C96-C92
+4Q2022	2090	3.89%	=B97/B93-1	=C97-C93
+1Q2023	1690	3.64%	=B98/B94-1	=C98-C94
+2Q2023	1530	3.63%	=B99/B95-1	=C99-C95
+3Q2023	1370	4.22%	=B100/B96-1	=C100-C96
+4Q2023	2070	4.38%	=B101/B97-1	=C101-C97
+1Q2024	1490	4.15%	=B102/B98-1	=C102-C98
+2Q2024	2760	4.52%	=B103/B99-1	=C103-C99
+3Q2024	2960	3.94%	=B104/B100-1	=C104-C100
+4Q2024	4150	4.35%	=B105/B101-1	=C105-C101
+1Q2025	3280	4.35%	=B106/B102-1	=C106-C102
+2Q2025	3680	4.27%	=B107/B103-1	=C107-C103
+3Q2025	4040	4.25%	=B108/B104-1	=C108-C104
+4Q2025	5630	4.10%	=B109/B105-1	=C109-C105
+1Q2026	5920	4.18%	=B110/B106-1	=C110-C106
+2Q2026	5170	4.43%	=B111/B107-1	=C111-C107
+3Q2026	4830	4.93%	=B112/B108-1	=C112-C108

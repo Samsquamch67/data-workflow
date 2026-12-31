@@ -1,0 +1,16 @@
+What moves the answer
+One change at a time against the base case. Today's prices.
+
+Case	Pool today (units)	Pool / 2027 REIT buying (years)	Long-run, units a year	Long-run, $B a year
+Base case	341328.6872	4.9149	24944.3366	7.3276
+Only half of 10-to-25-year units count	259888.86	3.7422	23904.5414	7.0222
+No size limit	455104.9162	6.5532	25618.5559	7.5257
+Half of units are in big enough communities	227552.4581	3.2766	24206.4719	7.1109
+REIT capital of $15B a year	341328.6872	6.6845	23786.3183	6.9874
+REIT capital of $25B a year	341328.6872	4.0107	25580.6788	7.5145
+Deliveries stay at 10,445 a year	341328.6872	4.9149	13616.0993	3.9998
+Deliveries reach 40,000 a year	341328.6872	4.9149	36618.9199	10.7571
+Price $210,000 a unit (NIC average, opened since 2000)	341328.6872	3.5179	25941.3435	5.4545
+Price $377,000 a unit (what REITs paid in 2026)	341328.6872	6.3119	24021.1295	9.0621
+
+The long-run pace depends mostly on deliveries. Pool size and today's buying mainly change how long it takes to get there.

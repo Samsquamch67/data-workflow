@@ -1,0 +1,51 @@
+Cross-checks
+Estimates compared with independent figures.
+
+Check	This model	Independent figure	Difference	Comment
+National units vs. NIC outlook p. 27 (2025 units needed / 80+ growth)	1852500	=59939/0.033	=B5/C5-1	The outlook's own model implies nearly the same base
+Primary share of 99-metro units vs. share implied by occupancy	64.88%	=(0.9-0.894)/(0.9-0.891)	=B6/C6-1	4Q25: Primary 89.1%, Secondary 90.0%, combined 89.4%. Rounding makes this a loose check
+Public-owner units vs. ASHA 50	346650.5974	=627470*0.58	=B7/C7-1	2026 ASHA 50: top 50 owners hold 627,470 units, 58% with public companies. Includes nursing beds in CCRCs
+Average price, covered tiers vs. NIC MAP 3Q26	204727.0944	209595	=B8/C8-1	Traded assets skew newer than the stock, so $210,000 may flatter the total
+Total covered value ($B) vs. NIC implied market value ($B)	322.3684	327.7	=B9/C9-1	NIC, Summer 2024, senior housing only. A different unit definition and older prices
+Turnover: trailing volume / covered value vs. 2025 properties sold / communities	6.68%	7.20%	=B10/C10-1	Two routes to the market-wide sale rate
+ASHA 50 net adds (Welltower, Ventas, AHR), year to June 2026, vs. their annualized units in this model	=18316+7879+4743	39599.869	=B11/C11-1	Third-quarter buying came after the ASHA cutoff, so the annualized 2026 figure should be higher
+Vintage value ties to TAM ($B)	161.4836	161.4836	=B12/C12-1	Should be zero
+
+
+Sources
+NIC MAP, Senior Housing Market Outlook, 2nd ed., 2026	NIC MAP client report
+NIC MAP, U.S. Quarterly Report, 3Q26 (sales)	NIC MAP client report
+NIC MAP, Transaction Monitor Report, 2Q26	NIC MAP client report
+NCREIF white paper slides (NIC MAP 4Q25 supply table)	https://ncreif.org/__static/jdj5jdewjfa1cundvlb1uk9wsi5euhy0/NCREIF-White-Paper-Investing-in-Senior-Housing-October-2026-slides.pdf
+NIC MAP, 3Q26 pricing, volume and construction	https://www.nicmap.com/blog/senior-housing-market-metrics/
+NIC, 214-market expansion	https://www.nic.org/news-press/senior-living-occupancy-grows-amid-construction-slowdown-limiting-options-for-older-adults/
+NIC, Summer 2024 at-a-glance (ownership, market value)	https://nic.us-ord-1.linodeobjects.com/2024/08/SHAAG-Summer2024.pdf
+CDC/NCHS NPALS 2025, residential care	https://www.cdc.gov/nchs/data/npals/2025/2025-NPALS-RCC-weighted-estimates.pdf
+CDC/NCHS Data Brief 222 (small communities)	https://www.cdc.gov/nchs/data/databriefs/db222.pdf
+CDC/NCHS NPALS 2022 not-for-profit share, via Elevyr	https://www.elevyr.com/insights/senior-living-industry-statistics
+AHCA/NCAL Fast Facts, June 2026	https://www.ahcancal.org/Advocacy/State%20Data/US_AL_Fast_Facts_2026.pdf
+2026 ASHA 50 owners	https://editions.mydigitalpublication.com/publication/?i=869446&p=20&view=issueViewer
+JLL Spring 2026 investor survey	https://jll.com/content/dam/jllcom/en/us/documents/reports/research-reports/26-insights-seniors-housing-care-investor-survey-and-trends.pdf
+Bisnow on REIT share of deals, Oct 2026	https://www.bisnow.com/news/national/senior-housing/reits-are-buying-up-senior-housing-will-development-follow-
+10-year Treasury, month-ends (FRED DGS10)	https://higginsstrategy.com/charts/ten-year-yield/
+10-year Treasury, annual averages	https://www.crowdfundedwealth.com/articles/10-year-treasury-yield-history-annual-monthly-1962-2026
+10-year Treasury, December 31, 2026	https://tradingeconomics.com/united-states/government-bond-yield
+Cap-rate spread (JLL Research, via Hislop)	https://rhislop3.com/senior-housings-leverage-problem-the-math-behind-the-bet/
+Agency loan quotes, December 2026	https://creterminal.com/updates/national-multifamily-capital-markets-2026-36333106744281038f5fe856f82b8b26
+Chilton REIT Outlook, December 2026	https://chiltonreit.com/wp-content/uploads/2026/12/Chilton-REIT-Outlook-December-2026.pdf
+Newmark fee commentary	https://www.rfp.wiki/specialty-industries/real-estate-property/real-estate-services-companies/newmark
+Newmark Seniors Housing 2024 sales	https://www.connectcre.com/awards/2025-top-broker-awards/national/newmark-seniors-housing-group/
+Newmark 4Q25 (revenue, debt share)	https://www.investing.com/news/company-news/newmark-q4-2025-slides-record-revenue-strong-outlook-on-debt-wave-93CH-4525008
+2025 revenue, other brokers	https://www.realestate-reviews.net/commercial-brokerages
+NIC 4Q25 occupancy by tier	https://www.nic.org/blog/senior-housing-4q25-key-takeaways/
+DHC investor deck, Feb 2026 (99-metro occupancy, 89.4%)	https://s24.q4cdn.com/823398264/files/doc_presentations/2026/DHC-Investor-Deck-February-2026-FINAL1.pdf
+Ventas 3Q26 call ($346,000 a unit)	https://www.benzinga.com/news/26/10/62661629/ventas-q3-2026-earnings-call-transcript
+Welltower 3Q26 supplement	https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26combinedearningsrel.htm
+Welltower 1Q26 release (Amica)	https://www.sec.gov/Archives/edgar/data/0000766704/000076670426000018/a1q26earningsrelease991.htm
+Welltower 3Q26 10-Q (62-property portfolio)	https://welltower.com/wp-content/uploads/2026/10/3Q26-10Q-2026.pdf
+Janus Living 3Q26 release	https://www.sec.gov/Archives/edgar/data/0002100805/000162828026068876/ex99109302026.htm
+Janus Living filing (1Q26 deals)	https://www.sec.gov/Archives/edgar/data/0002100805/000110465926089993/filename1.htm
+American Healthcare REIT 3Q26 release	https://www.sec.gov/Archives/edgar/data/0001632970/000119312526449893/ahr-ex99_1.htm
+Sabra 3Q26 release	https://www.sec.gov/Archives/edgar/data/1492298/000149229826000032/sbraex9912026q3.htm
+REBusinessOnline (LTC)	https://rebusinessonline.com/healthcare-reits-accelerate-buying-spree/
+REIT share of volume, 36% (NIC MAP via Walker & Dunlop)	https://finance.yahoo.com/real-estate/articles/reits-share-senior-housing-deals-005325661.html

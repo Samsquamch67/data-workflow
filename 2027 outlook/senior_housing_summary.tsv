@@ -1,0 +1,38 @@
+U.S. senior housing: how much institutional-quality product can be bought each year
+As of December 31, 2026. Estimates built on NIC MAP reports, company filings and public data.
+
+REIT buying of U.S. senior housing, today's prices	Low	Base	High
+2026 pace, annualized ($B)	20.4007	20.4007	20.4007
+Units that buys in 2027	66704.1711	69447.2319	54076.7353
+Private institutional-quality pool (units)	259888.86	341328.6872	455104.9162
+Average, 2027-31 ($B a year)	8.8532	14.4134	16.674
+Average, 2032-36 ($B a year)	3.6699	8.3464	13.1124
+10-year average ($B a year)	6.2616	11.3799	14.8932
+Long-run pace ($B a year)	2.7244	7.3276	13.2303
+Long-run pace (units a year)	12957.2611	24944.3366	35070.0096
+Years until the pool is empty if 2027 buying never slows	5	7	13+
+
+See Scenarios for the assumptions behind each case and what each one needs.
+Low, base and high cover public REITs only. The NIC lines below cover all buyers.
+
+All buyers, institutional quality by age, size and buyer type	NIC as reported	Plus full REIT gap	Midpoint
+Sold a year now ($B)	11.9423	20.5739	16.2581
+Long-run pace ($B a year)	6.675	11.4996	9.0873
+Long-run pace (units a year)	31932.8993	44721.4921	38327.1957
+
+Backup: the whole market
+Tier	Total units	Total value ($B)	Private for-profit units	Private for-profit value ($B)	Private share of units	Confidence in units
+Primary (31 metros)	702565.2174	169.3423	330205.6522	79.5909	47.00%	High
+Secondary (68 metros)	380295.1685	75.7226	197753.4876	39.3757	52.00%	Medium
+Tertiary (115 metros)	491764.6141	77.3036	270470.5377	42.517	55.00%	Low
+Non-covered AL, 25+ units	113502.7492	13.0843	82402.996	9.4992	72.60%	Low
+Non-covered AL, 4-25 beds	156258.21	14.7379	135944.6427	12.822	87.00%	Medium
+Total	1844385.9592	350.1906	1016777.3162	183.8047	55.13%
+
+Main cautions
+Pool width, deliveries and price by tier are my assumptions. NIC sales and property data would replace them.
+Tertiary units are a residual from NIC's "approximately 85%" coverage figure and could be off by 90,000 or more.
+Not-for-profit sales, public-owner disposals and portfolio mergers are not counted, so actual volume can run higher.
+Active adult, skilled nursing and non-U.S. assets are excluded.
+
+Blue = typed input; black = formula; green = link to another tab; yellow = fill in with NIC data.

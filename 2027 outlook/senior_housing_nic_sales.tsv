@@ -1,0 +1,74 @@
+What NIC MAP's 3Q26 sales report adds
+Source: NIC MAP, U.S. Quarterly Report, Seniors Housing + Care, 3Q26. Orange = read from the report's charts.
+
+A. Senior housing sales, past 12 months (p. 3)
+Volume ($M)	21546.4
+Properties	1176
+Units	123274
+Average price per unit	209595
+Units per property	=B7/B6
+
+B. How much of that is institutional quality? (price per unit is not used to screen)	IL	AL	Average
+Method 1: what institutional money bought (p. 4, past 12 months, % of dollars)
+Public buyers	32.00%	25.20%	=AVERAGE(B13:C13)	The chart labels this slice "User/Other", but the slices only add to 100% if it is public buyers. Worth confirming with NIC.
+Institutional buyers	22.70%	24.60%	=AVERAGE(B14:C14)
+Cross-border buyers	2.50%	3.20%	=AVERAGE(B15:C15)
+Institutional money, share and volume ($B)	=D13+D14+D15	=B16*B5/1000
+Method 2: age and size of the building
+Share of sales opened 2000 or later	61.79%			Measured from 2023-25 sales (NIC monitor tab)
+Share in communities of about 80+ units	75.00%			Supported by the NIC monitor: 100+ unit buildings are about 75% of units sold
+Units sold that pass	=B7*B18*B19
+Volume at the average price for buildings opened since 2000 ($B)	12.0125
+Institutional-quality units sold, past 12 months (method 2)	=B20
+Institutional-quality volume, average of both methods ($B)	=AVERAGE(C16,B21)
+
+C. REITs: company filings vs. NIC's top-buyer table (p. 5), $M	Filings, 9 mo.	NIC, 12 mo.	Gap, at least
+Welltower	4431.3355	2435.1	=B26-C26
+Ventas	5200	1881.6	=B27-C27
+Janus Living (not in NIC's top 20, so under $240M)	2152	240	=B28-C28
+American Healthcare REIT	2070	1373.4	=B29-C29
+Sabra	747.2	420.2	=B30-C30
+LTC Properties	700	318.6	=B31-C31
+Total	=SUM(B26:B31)	=SUM(C26:C31)	=B32-C32
+NIC's window is a quarter longer, so the true gap is larger. Likely causes: deals not yet entered, and buyers logged under property LLC names (several appear in NIC's top-deal list).
+Institutional-quality volume if NIC missed the whole gap ($B)	=B23+D32/1000			Upper bound. If the deals are in NIC's total under LLC names, the lower figure holds.
+
+D. Long-run pace: properties sold a year (NIC MAP outlook, p. 20)
+	2010	2011	2012	2013	2014	2015	2016	2017	2018	2019	2020	2021	2022	2023	2024	2025
+Properties sold	383	666	518	739	668	759	527	637	711	574	335	645	465	771	1025	1094
+16-year average	=AVERAGE(B38:Q38)
+Average as % of the past 12 months	=B39/B6
+
+	NIC as reported	Plus full REIT gap	Midpoint
+Institutional-quality volume today ($B a year)	=B23	=B34	=AVERAGE(B43:C43)
+Long-run pace at the 16-year average sale rate ($B a year)	=B43*$B$40	=C43*$B$40	=AVERAGE(B44:C44)
+Long-run units a year	=B22*$B$40	44721.4921	=AVERAGE(B45:C45)	The REIT gap is converted to units at the 2026 average price REITs paid
+For comparison: roll-forward model, base case ($B a year)	7.3276			Independent method, REIT buyers only
+
+E. Senior housing volume by quarter ($M, p. 1 chart, +/-$40M)
+	Q1	Q2	Q3	Q4	Year
+2012	850	1270	1310	4550	=SUM(B50:E50)
+2013	2780	1310	3980	3760	=SUM(B51:E51)
+2014	1730	2840	6880	2640	=SUM(B52:E52)
+2015	3520	5010	2400	3540	=SUM(B53:E53)
+2016	1390	1630	2640	2090	=SUM(B54:E54)
+2017	3960	1230	3100	1250	=SUM(B55:E55)
+2018	2680	1710	2190	2620	=SUM(B56:E56)
+2019	2190	2600	3520	3760	=SUM(B57:E57)
+2020	2460	670	1350	1570	=SUM(B58:E58)
+2021	2150	2090	5110	2600	=SUM(B59:E59)
+2022	1370	2310	1430	2090	=SUM(B60:E60)
+2023	1690	1530	1370	2070	=SUM(B61:E61)
+2024	1490	2760	2960	4150	=SUM(B62:E62)
+2025	3280	3680	4040	5630	=SUM(B63:E63)
+2026 (nine months)	5920	5170	4830		=SUM(B64:E64)
+Average, 2012-2025					=AVERAGE(F50:F63)
+
+F. Who buys and who sells ($M, senior housing and nursing care, p. 4 charts)	2023	2024	2025	2026, 9 mo.
+Public: bought	1000	3500	7650	5650
+Public: sold	1250	1850	2750	3350
+Institutional: bought	3900	4100	5500	3750
+Institutional: sold	4600	5700	7700	6350
+Private: bought	6650	7600	11250	10900
+Private: sold	5750	7450	12450	10450
+Institutional: net sold	=B71-B70	=C71-C70	=D71-D70	=E71-E70

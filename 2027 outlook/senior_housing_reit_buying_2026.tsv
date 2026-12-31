@@ -1,0 +1,19 @@
+What public REITs bought in the U.S., January to September 2026
+Senior housing only. Entity mergers, joint-venture buyouts and non-U.S. deals are left out where disclosed.
+
+REIT	Volume ($M)	Price per unit	Units	Units basis	Source and method
+Welltower (U.S. only)	=(8054.75-4100*0.72)*(1063-964)/((1063-964)+(579-564))	=B5*10^6/D5	=112450-102954	Reported	3Q26 supplement: operating-segment purchases of $8,055M, less Amica (C$4.1B at an assumed 0.72), split U.S./U.K. by net property adds (99 and 15). Units are the net change in U.S. pro rata units, so gross buying was higher. Excludes loans.
+Ventas	5200	346000	=B6*10^6/C6	Derived	3Q26 call: $5.2B closed year to date, about $346,000 a unit
+Janus Living (Healthpeak)	=402+1750	=B7*10^6/D7	=2475+1432+402*10^6/346000	Mostly reported	1Q26 portfolios of $402M (units estimated at Ventas's price); 3Q26 $1.75B for 3,907 units. The 1Q26 $312M partner buyout is excluded; two 2Q26 deals are missing.
+American Healthcare REIT	2070	400000	=B8*10^6/C8	Assumption	3Q26 release: $2.07B of operating-portfolio purchases. Price per unit is my assumption (Class A, newer).
+Sabra	747.2	250000	=B9*10^6/C9	Assumption	3Q26 release: total investments, mostly senior housing. Slightly overstates.
+LTC Properties	700	250000	=B10*10^6/C10	Assumption	REBusinessOnline, Oct 2026: expected senior housing purchases closed by end of 3Q26
+Nine months	=SUM(B5:B10)	=B11*10^6/D11	=SUM(D5:D10)
+Annualized	=B11/3*4	=C11	=D11/3*4
+
+Not counted: NHI and CareTrust (senior housing amount not broken out), Sonida (merger), and private buyers.
+Already lined up after September: Welltower has a 62-property U.S. portfolio under contract; AHR has over $1.0B awarded; Sabra $385M of senior housing; Janus closed $370M in October.
+
+Against total market volume
+NIC MAP, trailing 4 quarters to 3Q26 ($M)	21546.4				Senior housing, preliminary
+Annualized REIT buying as % of that	=B12/B18				Too high to be real, since private buyers also bought. See the NIC sales tab: NIC credits these REITs with less than half of what they report.

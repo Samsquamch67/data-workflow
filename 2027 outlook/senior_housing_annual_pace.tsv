@@ -1,0 +1,57 @@
+How long the REIT pace can last, and what follows
+Starts from the 2026 pace, then rolls the private pool forward ten years.
+
+Step 1: how wide is the pool? (private for-profit owners, NIC's 214 metros)	Low	Base	High
+10-to-25-year units that REITs would buy	50.00%	100.00%	100.00%	Low counts half (renovated only). Under-10-year units always count.
+Units in communities that are big enough	75.00%	75.00%	100.00%	Assumption: 75% of units are in communities of about 80+ units. High applies no size limit.
+Pool today (units)	259888.86	341328.6872	455104.9162
+Price per unit	210262.069	=AVERAGE(B8,D8)	377254.9126	Low = NIC average for buildings opened since 2000. High = what REITs paid in 2026. Base = midpoint.
+Pool value ($B)	=B7*B8/10^9	=C7*C8/10^9	=D7*D8/10^9
+Aging out each year, % of pool	5.52%	3.18%	3.18%	Units passing 25 years, or crossing 10 years without renovation in the low case
+Upgraded or bought from not-for-profits each year (units)	6344.588	6344.588	8459.4506	Assumptions, in Inputs
+REIT buying in 2027 (units)	66704.1711	69447.2319	54076.7353	Base and high hold the 2026 dollar pace. Low falls halfway back to 2025 public buying (about $7.7B, NIC). Divided by the price above.
+REIT buying as % of the pool	=B12/B7	=C12/C7	=D12/D7	Held constant: as the pool shrinks, so does buying
+Deliveries a year by 2033 (units)	10445	25000	40000	Low = today's pace. High is near the 2018 peak in starts (about 43,600).
+Share of deliveries that enter the pool	90.00%	90.00%	90.00%	Assumption
+
+Step 2: base case	2027	2028	2029	2030	2031	2032	2033	2034	2035	2036	10-yr avg	2027-31	2032-36
+Pool at start of year (units)	=$C$7	=B23	=C23	=D23	=E23	=F23	=G23	=H23	=I23	=J23
+Plus: new deliveries	=(10445+($C$14-10445)*0/5)*$C$15	=(10445+($C$14-10445)*0/5)*$C$15	=(10445+($C$14-10445)*1/5)*$C$15	=(10445+($C$14-10445)*2/5)*$C$15	=(10445+($C$14-10445)*3/5)*$C$15	=(10445+($C$14-10445)*4/5)*$C$15	=(10445+($C$14-10445)*5/5)*$C$15	=(10445+($C$14-10445)*5/5)*$C$15	=(10445+($C$14-10445)*5/5)*$C$15	=(10445+($C$14-10445)*5/5)*$C$15	=AVERAGE(B19:K19)	=AVERAGE(B19:F19)	=AVERAGE(G19:K19)
+Plus: upgrades and not-for-profit sales	=$C$11	=$C$11	=$C$11	=$C$11	=$C$11	=$C$11	=$C$11	=$C$11	=$C$11	=$C$11
+Less: aged out	=-B18*$C$10	=-C18*$C$10	=-D18*$C$10	=-E18*$C$10	=-F18*$C$10	=-G18*$C$10	=-H18*$C$10	=-I18*$C$10	=-J18*$C$10	=-K18*$C$10	=AVERAGE(B21:K21)	=AVERAGE(B21:F21)	=AVERAGE(G21:K21)
+Less: bought by REITs	=-B18*$C$13	=-C18*$C$13	=-D18*$C$13	=-E18*$C$13	=-F18*$C$13	=-G18*$C$13	=-H18*$C$13	=-I18*$C$13	=-J18*$C$13	=-K18*$C$13	=AVERAGE(B22:K22)	=AVERAGE(B22:F22)	=AVERAGE(G22:K22)
+Pool at end of year (units)	=SUM(B18:B22)	=SUM(C18:C22)	=SUM(D18:D22)	=SUM(E18:E22)	=SUM(F18:F22)	=SUM(G18:G22)	=SUM(H18:H22)	=SUM(I18:I22)	=SUM(J18:J22)	=SUM(K18:K22)
+REIT buying, today's prices ($B)	=-B22*$C$8/10^9	=-C22*$C$8/10^9	=-D22*$C$8/10^9	=-E22*$C$8/10^9	=-F22*$C$8/10^9	=-G22*$C$8/10^9	=-H22*$C$8/10^9	=-I22*$C$8/10^9	=-J22*$C$8/10^9	=-K22*$C$8/10^9	=AVERAGE(B24:K24)	=AVERAGE(B24:F24)	=AVERAGE(G24:K24)
+
+Step 2: low case	2027	2028	2029	2030	2031	2032	2033	2034	2035	2036	10-yr avg	2027-31	2032-36
+Pool at start of year (units)	=$B$7	=B32	=C32	=D32	=E32	=F32	=G32	=H32	=I32	=J32
+Plus: new deliveries	=(10445+($B$14-10445)*0/5)*$B$15	=(10445+($B$14-10445)*0/5)*$B$15	=(10445+($B$14-10445)*1/5)*$B$15	=(10445+($B$14-10445)*2/5)*$B$15	=(10445+($B$14-10445)*3/5)*$B$15	=(10445+($B$14-10445)*4/5)*$B$15	=(10445+($B$14-10445)*5/5)*$B$15	=(10445+($B$14-10445)*5/5)*$B$15	=(10445+($B$14-10445)*5/5)*$B$15	=(10445+($B$14-10445)*5/5)*$B$15	=AVERAGE(B28:K28)	=AVERAGE(B28:F28)	=AVERAGE(G28:K28)
+Plus: upgrades and not-for-profit sales	=$B$11	=$B$11	=$B$11	=$B$11	=$B$11	=$B$11	=$B$11	=$B$11	=$B$11	=$B$11
+Less: aged out	=-B27*$B$10	=-C27*$B$10	=-D27*$B$10	=-E27*$B$10	=-F27*$B$10	=-G27*$B$10	=-H27*$B$10	=-I27*$B$10	=-J27*$B$10	=-K27*$B$10	=AVERAGE(B30:K30)	=AVERAGE(B30:F30)	=AVERAGE(G30:K30)
+Less: bought by REITs	=-B27*$B$13	=-C27*$B$13	=-D27*$B$13	=-E27*$B$13	=-F27*$B$13	=-G27*$B$13	=-H27*$B$13	=-I27*$B$13	=-J27*$B$13	=-K27*$B$13	=AVERAGE(B31:K31)	=AVERAGE(B31:F31)	=AVERAGE(G31:K31)
+Pool at end of year (units)	=SUM(B27:B31)	=SUM(C27:C31)	=SUM(D27:D31)	=SUM(E27:E31)	=SUM(F27:F31)	=SUM(G27:G31)	=SUM(H27:H31)	=SUM(I27:I31)	=SUM(J27:J31)	=SUM(K27:K31)
+REIT buying, today's prices ($B)	=-B31*$B$8/10^9	=-C31*$B$8/10^9	=-D31*$B$8/10^9	=-E31*$B$8/10^9	=-F31*$B$8/10^9	=-G31*$B$8/10^9	=-H31*$B$8/10^9	=-I31*$B$8/10^9	=-J31*$B$8/10^9	=-K31*$B$8/10^9	=AVERAGE(B33:K33)	=AVERAGE(B33:F33)	=AVERAGE(G33:K33)
+
+Step 2: high case	2027	2028	2029	2030	2031	2032	2033	2034	2035	2036	10-yr avg	2027-31	2032-36
+Pool at start of year (units)	=$D$7	=B41	=C41	=D41	=E41	=F41	=G41	=H41	=I41	=J41
+Plus: new deliveries	=(10445+($D$14-10445)*0/5)*$D$15	=(10445+($D$14-10445)*0/5)*$D$15	=(10445+($D$14-10445)*1/5)*$D$15	=(10445+($D$14-10445)*2/5)*$D$15	=(10445+($D$14-10445)*3/5)*$D$15	=(10445+($D$14-10445)*4/5)*$D$15	=(10445+($D$14-10445)*5/5)*$D$15	=(10445+($D$14-10445)*5/5)*$D$15	=(10445+($D$14-10445)*5/5)*$D$15	=(10445+($D$14-10445)*5/5)*$D$15	=AVERAGE(B37:K37)	=AVERAGE(B37:F37)	=AVERAGE(G37:K37)
+Plus: upgrades and not-for-profit sales	=$D$11	=$D$11	=$D$11	=$D$11	=$D$11	=$D$11	=$D$11	=$D$11	=$D$11	=$D$11
+Less: aged out	=-B36*$D$10	=-C36*$D$10	=-D36*$D$10	=-E36*$D$10	=-F36*$D$10	=-G36*$D$10	=-H36*$D$10	=-I36*$D$10	=-J36*$D$10	=-K36*$D$10	=AVERAGE(B39:K39)	=AVERAGE(B39:F39)	=AVERAGE(G39:K39)
+Less: bought by REITs	=-B36*$D$13	=-C36*$D$13	=-D36*$D$13	=-E36*$D$13	=-F36*$D$13	=-G36*$D$13	=-H36*$D$13	=-I36*$D$13	=-J36*$D$13	=-K36*$D$13	=AVERAGE(B40:K40)	=AVERAGE(B40:F40)	=AVERAGE(G40:K40)
+Pool at end of year (units)	=SUM(B36:B40)	=SUM(C36:C40)	=SUM(D36:D40)	=SUM(E36:E40)	=SUM(F36:F40)	=SUM(G36:G40)	=SUM(H36:H40)	=SUM(I36:I40)	=SUM(J36:J40)	=SUM(K36:K40)
+REIT buying, today's prices ($B)	=-B40*$D$8/10^9	=-C40*$D$8/10^9	=-D40*$D$8/10^9	=-E40*$D$8/10^9	=-F40*$D$8/10^9	=-G40*$D$8/10^9	=-H40*$D$8/10^9	=-I40*$D$8/10^9	=-J40*$D$8/10^9	=-K40*$D$8/10^9	=AVERAGE(B42:K42)	=AVERAGE(B42:F42)	=AVERAGE(G42:K42)
+
+Step 3: if REITs hold the 2027 pace flat instead of slowing	Low	Base	High
+Net loss from the pool in 2027 (units)	=B7-B48	=C7-B49	=D7-B50
+Years until the pool is empty, with deliveries as above	=IF(COUNTIF(B48:N48,0)=0,"13+",14-COUNTIF(B48:N48,0))	=IF(COUNTIF(B49:N49,0)=0,"13+",14-COUNTIF(B49:N49,0))	=IF(COUNTIF(B50:N50,0)=0,"13+",14-COUNTIF(B50:N50,0))	Buying would slow well before this. Read it as a ceiling.
+Pool at end of year, buying held flat (units)	2027	2028	2029	2030	2031	2032	2033	2034	2035	2036	2037	2038	2039
+Low case	=MAX(0,$B$7*(1-$B$10)+(10445+($B$14-10445)*0/5)*$B$15+$B$11-$B$12)	=MAX(0,B48*(1-$B$10)+(10445+($B$14-10445)*0/5)*$B$15+$B$11-$B$12)	=MAX(0,C48*(1-$B$10)+(10445+($B$14-10445)*1/5)*$B$15+$B$11-$B$12)	=MAX(0,D48*(1-$B$10)+(10445+($B$14-10445)*2/5)*$B$15+$B$11-$B$12)	=MAX(0,E48*(1-$B$10)+(10445+($B$14-10445)*3/5)*$B$15+$B$11-$B$12)	=MAX(0,F48*(1-$B$10)+(10445+($B$14-10445)*4/5)*$B$15+$B$11-$B$12)	=MAX(0,G48*(1-$B$10)+(10445+($B$14-10445)*5/5)*$B$15+$B$11-$B$12)	=MAX(0,H48*(1-$B$10)+(10445+($B$14-10445)*5/5)*$B$15+$B$11-$B$12)	=MAX(0,I48*(1-$B$10)+(10445+($B$14-10445)*5/5)*$B$15+$B$11-$B$12)	=MAX(0,J48*(1-$B$10)+(10445+($B$14-10445)*5/5)*$B$15+$B$11-$B$12)	=MAX(0,K48*(1-$B$10)+(10445+($B$14-10445)*5/5)*$B$15+$B$11-$B$12)	=MAX(0,L48*(1-$B$10)+(10445+($B$14-10445)*5/5)*$B$15+$B$11-$B$12)	=MAX(0,M48*(1-$B$10)+(10445+($B$14-10445)*5/5)*$B$15+$B$11-$B$12)
+Base case	=MAX(0,$C$7*(1-$C$10)+(10445+($C$14-10445)*0/5)*$C$15+$C$11-$C$12)	=MAX(0,B49*(1-$C$10)+(10445+($C$14-10445)*0/5)*$C$15+$C$11-$C$12)	=MAX(0,C49*(1-$C$10)+(10445+($C$14-10445)*1/5)*$C$15+$C$11-$C$12)	=MAX(0,D49*(1-$C$10)+(10445+($C$14-10445)*2/5)*$C$15+$C$11-$C$12)	=MAX(0,E49*(1-$C$10)+(10445+($C$14-10445)*3/5)*$C$15+$C$11-$C$12)	=MAX(0,F49*(1-$C$10)+(10445+($C$14-10445)*4/5)*$C$15+$C$11-$C$12)	=MAX(0,G49*(1-$C$10)+(10445+($C$14-10445)*5/5)*$C$15+$C$11-$C$12)	=MAX(0,H49*(1-$C$10)+(10445+($C$14-10445)*5/5)*$C$15+$C$11-$C$12)	=MAX(0,I49*(1-$C$10)+(10445+($C$14-10445)*5/5)*$C$15+$C$11-$C$12)	=MAX(0,J49*(1-$C$10)+(10445+($C$14-10445)*5/5)*$C$15+$C$11-$C$12)	=MAX(0,K49*(1-$C$10)+(10445+($C$14-10445)*5/5)*$C$15+$C$11-$C$12)	=MAX(0,L49*(1-$C$10)+(10445+($C$14-10445)*5/5)*$C$15+$C$11-$C$12)	=MAX(0,M49*(1-$C$10)+(10445+($C$14-10445)*5/5)*$C$15+$C$11-$C$12)
+High case	=MAX(0,$D$7*(1-$D$10)+(10445+($D$14-10445)*0/5)*$D$15+$D$11-$D$12)	=MAX(0,B50*(1-$D$10)+(10445+($D$14-10445)*0/5)*$D$15+$D$11-$D$12)	=MAX(0,C50*(1-$D$10)+(10445+($D$14-10445)*1/5)*$D$15+$D$11-$D$12)	=MAX(0,D50*(1-$D$10)+(10445+($D$14-10445)*2/5)*$D$15+$D$11-$D$12)	=MAX(0,E50*(1-$D$10)+(10445+($D$14-10445)*3/5)*$D$15+$D$11-$D$12)	=MAX(0,F50*(1-$D$10)+(10445+($D$14-10445)*4/5)*$D$15+$D$11-$D$12)	=MAX(0,G50*(1-$D$10)+(10445+($D$14-10445)*5/5)*$D$15+$D$11-$D$12)	=MAX(0,H50*(1-$D$10)+(10445+($D$14-10445)*5/5)*$D$15+$D$11-$D$12)	=MAX(0,I50*(1-$D$10)+(10445+($D$14-10445)*5/5)*$D$15+$D$11-$D$12)	=MAX(0,J50*(1-$D$10)+(10445+($D$14-10445)*5/5)*$D$15+$D$11-$D$12)	=MAX(0,K50*(1-$D$10)+(10445+($D$14-10445)*5/5)*$D$15+$D$11-$D$12)	=MAX(0,L50*(1-$D$10)+(10445+($D$14-10445)*5/5)*$D$15+$D$11-$D$12)	=MAX(0,M50*(1-$D$10)+(10445+($D$14-10445)*5/5)*$D$15+$D$11-$D$12)
+
+Step 4: long-run pace, where additions equal losses	Low	Base	High
+Added to the pool each year (units)	=B14*B15+B11	=C14*C15+C11	=D14*D15+D11
+Lost each year, % of pool	=B10+B13	=C10+C13	=D10+D13
+Pool where it settles (units)	=B53/B54	=C53/C54	=D53/D54
+Long-run REIT buying (units a year)	=B55*B13	=C55*C13	=D55*D13
+Long-run REIT buying, today's prices ($B a year)	=B56*B8/10^9	=C56*C8/10^9	=D56*D8/10^9
