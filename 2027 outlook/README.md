@@ -30,7 +30,7 @@ The 10-year Treasury ended 2026 at [5.13%](https://tradingeconomics.com/united-s
 - **Funds are losing share.** Institutional buyers, the group that includes most private equity funds, made 18% of purchases in 2026, down from 32% in 2023. They sold about $2.6B more than they bought in nine months. These figures include nursing care.
 - **Debt no longer helps in year one.** Cap rates averaged [about 6.2%](https://rhislop3.com/senior-housings-leverage-problem-the-math-behind-the-bet/) in late 2025. Ten-year agency loans now cost [about 6.2-6.6%](https://creterminal.com/updates/national-multifamily-capital-markets-2026-36333106744281038f5fe856f82b8b26).
 - **Loans are smaller.** At a 6.2% cap rate and 1.4x coverage, a lender supports about 59% of value today, against 65% at the 2025 average yield and 75% when yields were 2.5%.
-- **Growth has to do the work.** We estimate a fund needs income growth of nearly 4% a year to earn 15% at a 6.2% cap rate, against about 3% at 2025 yields.
+- **Growth has to do the work.** We estimate a fund needs income growth of about 3.5% a year to earn 15% at a 6.2% cap rate, against about 3% at 2025 yields.
 
 Investors report the same. Chilton says leveraged private buyers [have stepped back](https://chiltonreit.com/wp-content/uploads/2026/12/Chilton-REIT-Outlook-December-2026.pdf), leaving acquisition cap rates 10-30 basis points higher.
 
