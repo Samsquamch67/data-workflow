@@ -65,4 +65,4 @@ Or download [`senior_housing_outlook_2026_chart_data.xlsx`](senior_housing_outlo
 
 ## Source
 
-NIC MAP, *Senior Housing Market Outlook*, second edition, 2026. Copyright 2026 NIC MAP. The report prohibits distributing any part of it without NIC MAP's written consent. Original sources are listed in each file.
+NIC MAP, *Senior Housing Market Outlook*, second edition, 2026. Copyright 2026 NIC MAP. Distributing any part of the report requires NIC MAP's prior written consent or license. Original sources are listed in each file.
