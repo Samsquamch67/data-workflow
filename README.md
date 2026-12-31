@@ -23,7 +23,7 @@ CBRE’s [December 7 investor update](https://ir.cbre.com/_assets/_45dfe4ae2dd6c
 
 The deck gives no margin, organic growth rate, backlog or customer concentration. Those are the four numbers investors need to value the business.
 
-**[Chart 1: The 2027 target needs about $0.5B more than 25% growth delivers](chart_1_2027_bridge.tsv)**\
+**[Chart 1: The 2027 target needs about $0.5B more than 25% growth delivers](cbre_data_center_2027/chart_1_2027_bridge.tsv)**\
 *Source: Company data; our 2026E assumes Q4 revenue of $780M. Onnec at $498M.*
 
 Our 2026 estimate is $2.78B, up 61%, in line with guidance for growth [above 60%](https://stockanalysis.com/stocks/cbre/transcripts/555842-q1-2026/). [Onnec](https://ir.cbre.com/press-releases/detail/270/cbre-expands-critical-infrastructure-capabilities) should add about $498M in 2027. The rest must come from organic growth of about 44%, unless the target includes deals not yet announced. The 25% rate is management’s [five-year outlook](https://stockanalysis.com/stocks/cbre/transcripts/653578-q2-2026/) for data center services across CBRE, so it is a reference point, not a CIS forecast.
@@ -41,7 +41,7 @@ CBRE earns data center revenue at each stage of an asset’s life, from land to 
 
 ### Growth accelerated in Q3, even without Pearce
 
-**[Chart 2: Critical infrastructure revenue rose 80% in a year to $744M](chart_2_cis_quarterly.tsv)**\
+**[Chart 2: Critical infrastructure revenue rose 80% in a year to $744M](cbre_data_center_2027/chart_2_cis_quarterly.tsv)**\
 *Source: CBRE restated history and 2026 10-Qs.*
 
 Management said its data center solutions business [grew nearly 30% in Q2](https://stockanalysis.com/stocks/cbre/transcripts/653578-q2-2026/), which implies Pearce contributed about $150M. Holding Pearce at that level, the rest of CIS grew about 43% in Q3. A $130-170M range for Pearce gives growth of 39-48%. The 2027 target therefore needs Q3’s pace to hold for five more quarters.
@@ -50,7 +50,7 @@ Reported revenue also overstates scale. Pass-through costs were 44% of CIS reven
 
 ### The 2030 goal now looks conservative
 
-**[Chart 3: The $10B goal for 2030 implies growth slows to about 13% after 2027](chart_3_infrastructure_path.tsv)**\
+**[Chart 3: The $10B goal for 2030 implies growth slows to about 13% after 2027](cbre_data_center_2027/chart_3_infrastructure_path.tsv)**\
 *Source: CBRE June 2026 overview, Q2 and Q3 2026 calls. 2026E implied by $7B growing just over 40%.*
 
 CBRE set a goal of $10B in infrastructure revenue and over $1B of EBITDA by 2030 on its Q2 call. In November the CEO said the company was [ahead of that plan](https://stockanalysis.com/stocks/cbre/transcripts/799311-j-p-morgan-2026-ultimate-services-investor-conference/). Data center services alone would reach about $7.6B by 2030 if they compounded at the guided 25% from $2.5B in 2025. We see a higher 2030 goal as a plausible 2027 catalyst.
@@ -82,14 +82,14 @@ Data centers were about 15% of 2025 core EBITDA of $3,157M, and about half of th
 
 CBRE says over half of its data center services revenue is [downstream work](https://ir.cbre.com/_assets/_45dfe4ae2dd6c1060f0428a0edbf0eb4/cbre/db/3583/33478/pdf/Critical_Infrastructure_Investor_Meeting_vF.pdf): managing sites, refitting them and doing project work. It has not said how much of the rest is late-stage construction. We therefore map exposure by service scope.
 
-**[Chart 6: Critical infrastructure work sits at the late end of the build cycle](chart_6_stage_exposure.tsv)**\
+**[Chart 6: Critical infrastructure work sits at the late end of the build cycle](cbre_data_center_2027/chart_6_stage_exposure.tsv)**\
 *Source: Our mapping from CBRE service descriptions. CBRE does not report revenue by stage.*
 
 Critical infrastructure services start once the shell is up. Turner & Townsend begins earlier, and land comes first. This order matters because delays and policy risk fall unevenly across the pipeline.
 
 ### Early-stage projects carry most of the risk
 
-**[Chart 7: 62% of tracked U.S. capacity has not started, and delays cluster early](chart_7_pipeline_by_stage.tsv)**\
+**[Chart 7: 62% of tracked U.S. capacity has not started, and delays cluster early](cbre_data_center_2027/chart_7_pipeline_by_stage.tsv)**\
 *Source: Energy Aspects and Kayrros, release dated Nov 2, 2026; 163 campuses above 50 MW. Completed-stage delays are 0.1 GW.*
 
 Satellite tracking by [Energy Aspects](https://www.energyaspects.com/resources/insights/two-thirds-of-planned-us-data-centre-capacity-has-yet-to-break-ground) shows 34% of capacity in field preparation running late, against 15% under construction. Goldman Sachs also sees post-election policy risk falling [mostly on projects that have not broken ground](https://www.goldmansachs.com/insights/articles/how-fast-will-power-capacity-for-us-data-centers-grow). That favors CBRE’s services over its land business.
@@ -105,7 +105,7 @@ Texas is the live test. In September the governor told the state regulator to is
 
 ### A larger installed base extends the runway
 
-**[Chart 8: Capacity at tracked AI sites could more than double by 2028](chart_8_ai_site_capacity.tsv)**\
+**[Chart 8: Capacity at tracked AI sites could more than double by 2028](cbre_data_center_2027/chart_8_ai_site_capacity.tsv)**\
 *Source: Epoch AI, AI data centers (CC BY 4.0), downloaded Dec 30, 2026. Our aggregation.*
 
 Each completed site adds to the pool for facilities management and, within 3-5 years, technology refreshes. At the U.S. sites [Epoch AI](https://epoch.ai/data/ai-data-centers) tracks, the median time from land clearing to a first operating building was about 28 months. That is based on 54 sites with usable dates.
@@ -114,7 +114,7 @@ Counts of capacity under construction differ widely by source. [Cushman & Wakefi
 
 ## Peers are mostly exposed through leasing and transactions
 
-**[Chart 4: CBRE discloses the largest data center revenue by a wide margin](chart_4_peer_scale.tsv)**\
+**[Chart 4: CBRE discloses the largest data center revenue by a wide margin](cbre_data_center_2027/chart_4_peer_scale.tsv)**\
 *Source: Company calls, Q3 2026 releases and NMRK stockholder letter. Dollar figures for JLL, NMRK and CWK are our math: 5% for JLL; $20B of annual deals at 45 basis points for NMRK.*
 
 JLL’s CFO said data centers contributed mid-single digits to [total revenue](https://stockanalysis.com/stocks/jll/transcripts/719940-q3-2026/) in Q3, helped by several very large leases.
@@ -137,7 +137,7 @@ Three differences matter for stock selection.
 
 Amazon, Microsoft, Alphabet and Meta [guided to about $720-740B](https://datacenterscope.com/ai-infrastructure/hyperscaler-capex-2026/) of 2026 capex, up around 75% from 2025. Alphabet expects a significant increase in 2027. CBRE’s deck shows demand exceeding supply by 24 GW in 2027 and 44 GW in 2030.
 
-**[Chart 5: New supply rises to 38 GW a year by 2030, or 16% annual growth](chart_5_supply_additions.tsv)**\
+**[Chart 5: New supply rises to 38 GW a year by 2030, or 16% annual growth](cbre_data_center_2027/chart_5_supply_additions.tsv)**\
 *Source: Our calculation from the supply forecast in CBRE's Dec 7 deck (third-party consultant).*
 
 New-build work follows annual additions, not the installed base. CBRE’s own source shows additions growing about 16% a year from 2026 to 2030, below the 25-40% growth it cites for its segments. Reaching the higher rate requires more revenue per GW, share gains or more retrofit work. All three are plausible, but none is quantified in the deck.
@@ -187,16 +187,16 @@ Data and formulas behind eight charts on CBRE's data center businesses and the U
 
 | Excel tab | What it holds | Plain text | Table |
 | --- | --- | --- | --- |
-| 1 2027 bridge | Critical infrastructure revenue, 2026E to the 2027 target | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_1_2027_bridge.tsv) | [View](chart_1_2027_bridge.tsv) |
-| 2 CIS quarterly | Quarterly and annual critical infrastructure revenue | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_2_cis_quarterly.tsv) | [View](chart_2_cis_quarterly.tsv) |
-| 3 Infrastructure path | Infrastructure revenue, 2022 to 2030 | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_3_infrastructure_path.tsv) | [View](chart_3_infrastructure_path.tsv) |
-| 4 Peer scale | Data center revenue at CBRE, JLL, NMRK and CWK | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_4_peer_scale.tsv) | [View](chart_4_peer_scale.tsv) |
-| 5 Supply additions | Global supply, demand and annual additions | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_5_supply_additions.tsv) | [View](chart_5_supply_additions.tsv) |
-| 6 Stage exposure | CBRE businesses by project stage | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_6_stage_exposure.tsv) | [View](chart_6_stage_exposure.tsv) |
-| 7 Pipeline by stage | U.S. capacity by build stage | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_7_pipeline_by_stage.tsv) | [View](chart_7_pipeline_by_stage.tsv) |
-| 8 AI site capacity | Capacity at 80 U.S. AI sites | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/chart_8_ai_site_capacity.tsv) | [View](chart_8_ai_site_capacity.tsv) |
-| EPS and land | EPS sensitivity and 2025 land profit | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/eps_and_land.tsv) | [View](eps_and_land.tsv) |
-| Construction activity | U.S. starts and source comparison | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/construction_activity.tsv) | [View](construction_activity.tsv) |
+| 1 2027 bridge | Critical infrastructure revenue, 2026E to the 2027 target | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/cbre_data_center_2027/chart_1_2027_bridge.tsv) | [View](cbre_data_center_2027/chart_1_2027_bridge.tsv) |
+| 2 CIS quarterly | Quarterly and annual critical infrastructure revenue | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/cbre_data_center_2027/chart_2_cis_quarterly.tsv) | [View](cbre_data_center_2027/chart_2_cis_quarterly.tsv) |
+| 3 Infrastructure path | Infrastructure revenue, 2022 to 2030 | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/cbre_data_center_2027/chart_3_infrastructure_path.tsv) | [View](cbre_data_center_2027/chart_3_infrastructure_path.tsv) |
+| 4 Peer scale | Data center revenue at CBRE, JLL, NMRK and CWK | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/cbre_data_center_2027/chart_4_peer_scale.tsv) | [View](cbre_data_center_2027/chart_4_peer_scale.tsv) |
+| 5 Supply additions | Global supply, demand and annual additions | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/cbre_data_center_2027/chart_5_supply_additions.tsv) | [View](cbre_data_center_2027/chart_5_supply_additions.tsv) |
+| 6 Stage exposure | CBRE businesses by project stage | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/cbre_data_center_2027/chart_6_stage_exposure.tsv) | [View](cbre_data_center_2027/chart_6_stage_exposure.tsv) |
+| 7 Pipeline by stage | U.S. capacity by build stage | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/cbre_data_center_2027/chart_7_pipeline_by_stage.tsv) | [View](cbre_data_center_2027/chart_7_pipeline_by_stage.tsv) |
+| 8 AI site capacity | Capacity at 80 U.S. AI sites | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/cbre_data_center_2027/chart_8_ai_site_capacity.tsv) | [View](cbre_data_center_2027/chart_8_ai_site_capacity.tsv) |
+| EPS and land | EPS sensitivity and 2025 land profit | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/cbre_data_center_2027/eps_and_land.tsv) | [View](cbre_data_center_2027/eps_and_land.tsv) |
+| Construction activity | U.S. starts and source comparison | [Copy](https://raw.githubusercontent.com/Samsquamch67/data-workflow/main/cbre_data_center_2027/construction_activity.tsv) | [View](cbre_data_center_2027/construction_activity.tsv) |
 
 ### Copy a chart's data into Excel
 
@@ -209,7 +209,7 @@ The formulas only work if the paste starts in A1. Each file is self-contained, s
 
 If everything lands in column A, select column A and use **Data > Text to Columns > Delimited > Tab**.
 
-Or download [`CBRE_data_center_chart_data.xlsx`](CBRE_data_center_chart_data.xlsx), which has every tab with formatting. Blue is a typed input, black is a formula, and yellow is an estimate.
+Or download [`CBRE_data_center_chart_data.xlsx`](cbre_data_center_2027/CBRE_data_center_chart_data.xlsx), which has every tab with formatting. Blue is a typed input, black is a formula, and yellow is an estimate.
 
 ### Reading the data
 
