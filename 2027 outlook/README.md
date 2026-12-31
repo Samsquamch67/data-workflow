@@ -36,19 +36,24 @@ Investors report the same. Chilton says leveraged private buyers [have stepped b
 
 Two points cut the other way. Fund purchases rose in dollars through 2025 and were down only about 9% in 2026 on an annualized basis. And rates have not driven total volume: across 59 quarters, the correlation between yield changes and volume growth is close to zero. Rates have changed who buys more than how much trades.
 
-## For the brokers, this matters mainly to Newmark
+## Smaller REITs have the most riding on it
 
-| 2027 senior housing fees | Low | Base | High | Base, % of 2025 revenue |
+| | 2026 pace | Base, 2027-31 average | Base, long run | 2026 buying, % of market cap |
 | --- | --- | --- | --- | --- |
-| NMRK | $29M | $39M | $44M | 1.2% |
-| JLL | $15M | $20M | $23M | 0.1% |
-| CBRE | $14M | $18M | $20M | Under 0.1% |
-| CWK | $5M | $7M | $8M | 0.1% |
-| CIGI | $2M | $3M | $4M | 0.1% |
+| Welltower | $5.9B | $4.2B | $2.1B | 3% |
+| Ventas | $6.9B | $4.9B | $2.5B | 14% |
+| Janus Living | $2.9B | $2.0B | $1.0B | 23% |
+| American Healthcare REIT | $2.8B | $2.0B | $1.0B | 18% |
+| Sabra | $1.0B | $0.7B | $0.4B | 17% |
+| LTC Properties | $0.9B | $0.7B | $0.3B | 39% |
 
-*Source: Our estimates. Assumes a 0.70% sales fee and 0.45% loan fee. Newmark's 25% share is its [2024 senior housing sales](https://www.connectcre.com/awards/2025-top-broker-awards/national/newmark-seniors-housing-group/) over NIC volume. Shares for the others are placeholders.*
+*Source: Our estimates, from company filings. U.S. senior housing only, a year, assuming each REIT keeps its 2026 share of REIT buying. Market caps are from [December 2026](https://tickerstat.com/stocks/industry/healthcare-hotel-reits).*
 
-A shift toward REIT buyers is a mild negative for fees. REITs buy more off-market and use less deal-level debt.
+- **Welltower depends least on U.S. purchases.** It is large relative to what it buys here, and it also buys in Canada and the U.K. Loans are left out.
+- **Janus and American Healthcare lean on them most.** Both have bought the equivalent of about a fifth of their market cap this year, annualized.
+- **LTC's figure overstates its growth.** It is largely swapping skilled nursing assets for senior housing.
+
+Fewer leveraged buyers helps REITs win deals, but their own margin is thinner too. Ventas reports a [6.6% year-one yield](https://finance.yahoo.com/markets/stocks/articles/ventas-inc-vtr-q3-2026-211013539.html) on 2026 purchases. That is about 1.5 points above today's 10-year, against 2.4 points at last year's close.
 
 ---
 
@@ -61,7 +66,7 @@ One file per tab, set up to paste into Excel.
 | Summary | Headline results | [Copy](https://github.com/Samsquamch67/data-workflow/raw/main/2027%20outlook/senior_housing_summary.tsv) | [View](senior_housing_summary.tsv) |
 | Scenarios | Low, base and high TAM and pace, what each needs, and chart data | [Copy](https://github.com/Samsquamch67/data-workflow/raw/main/2027%20outlook/senior_housing_scenarios.tsv) | [View](senior_housing_scenarios.tsv) |
 | Rates | Treasury yields, buyer mix, loan sizing and what funds and REITs can pay | [Copy](https://github.com/Samsquamch67/data-workflow/raw/main/2027%20outlook/senior_housing_rates.tsv) | [View](senior_housing_rates.tsv) |
-| Broker fees | 2027 fee estimates for NMRK, JLL, CBRE, CWK and CIGI | [Copy](https://github.com/Samsquamch67/data-workflow/raw/main/2027%20outlook/senior_housing_broker_fees.tsv) | [View](senior_housing_broker_fees.tsv) |
+| REIT impact | Buying by REIT in each case, against market cap | [Copy](https://github.com/Samsquamch67/data-workflow/raw/main/2027%20outlook/senior_housing_reit_impact.tsv) | [View](senior_housing_reit_impact.tsv) |
 | REIT buying 2026 | U.S. purchases by REIT, from filings | [Copy](https://github.com/Samsquamch67/data-workflow/raw/main/2027%20outlook/senior_housing_reit_buying_2026.tsv) | [View](senior_housing_reit_buying_2026.tsv) |
 | Annual pace | Ten-year roll-forward behind the pace | [Copy](https://github.com/Samsquamch67/data-workflow/raw/main/2027%20outlook/senior_housing_annual_pace.tsv) | [View](senior_housing_annual_pace.tsv) |
 | NIC sales | NIC MAP 3Q26 sales data, 2012-2026 | [Copy](https://github.com/Samsquamch67/data-workflow/raw/main/2027%20outlook/senior_housing_nic_sales.tsv) | [View](senior_housing_nic_sales.tsv) |

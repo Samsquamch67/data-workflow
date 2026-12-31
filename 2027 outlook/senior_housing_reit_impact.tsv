@@ -1,0 +1,30 @@
+What each case means for the healthcare REITs
+U.S. senior housing purchases only. Assumes each REIT keeps its 2026 share of REIT buying.
+
+Today	WELL	VTR	JAN	AHR	SBRA	LTC	Total	Basis
+2026 U.S. senior housing buying, annualized ($B)	5.9084	6.9333	2.8693	2.76	0.9962666667	0.9333333333	=SUM(B5:G5)	REIT buying 2026 tab. Welltower leaves out loans, Canada and the U.K.
+Share of REIT buying	=B5/$H$5	=C5/$H$5	=D5/$H$5	=E5/$H$5	=F5/$H$5	=G5/$H$5
+Market cap ($B)	194	48.7	12.3	15.2	5.85	2.37		TickerStat, December 2026; LTC from DividendData. Refresh before publishing.
+2026 buying as % of market cap	=B5/B7	=C5/C7	=D5/D7	=E5/E7	=F5/F7	=G5/G7		How much of the growth story rests on buying U.S. senior housing
+U.S. senior housing units owned, June 2026	130957	81449						2026 ASHA 50. Not collected for the others.
+
+2027-31 average buying ($B a year)	WELL	VTR	JAN	AHR	SBRA	LTC	Total
+Low	2.5641	3.0088	1.2452	1.1977	0.4323462896	0.4050353356	=SUM(B12:G12)
+Base	4.1744	4.8985	2.0272	1.95	0.7038755001	0.6594122726	=SUM(B13:G13)
+High	4.8291	5.6668	2.3452	2.2558	0.8142719877	0.7628351062	=SUM(B14:G14)
+
+Long-run buying ($B a year)	WELL	VTR	JAN	AHR	SBRA	LTC	Total
+Low	0.7890456837	0.9259144406	0.38318613	0.3685851716	0.1330467827	0.1246423285	=SUM(B17:G17)
+Base	2.1222	2.4903	1.0306	0.9913479213	0.3578430758	0.3352384275	=SUM(B18:G18)
+High	3.8318	4.4964	1.8608	1.7899	0.6461019035	0.6052881858	=SUM(B19:G19)
+
+Buying as % of market cap	WELL	VTR	JAN	AHR	SBRA	LTC		Basis
+2026	=B8	=C8	=D8	=E8	=F8	=G8
+2027-31, base	=B13/B7	=C13/C7	=D13/D7	=E13/E7	=F13/F7	=G13/G7		Market cap held at today's level
+Long run, base	=B18/B7	=C18/C7	=D18/D7	=E18/E7	=F18/F7	=G18/G7
+Growth given up, 2026 to long run (points of market cap)	=B22-B24	=C22-C24	=D22-D24	=E22-E24	=F22-F24	=G22-G24
+
+Year-one spread on new purchases	VTR							Basis
+Year-one yield	6.60%							Ventas 3Q26 call, year to date
+Less 10-year Treasury	1.47%							At 5.13%
+Same yield less the 10-year a year ago	=B28-0.0418							At 4.18%, December 31, 2025
