@@ -4,11 +4,11 @@ Starts from the 2026 pace, then rolls the private pool forward ten years.
 Step 1: how wide is the pool? (private for-profit owners, NIC's 214 metros)	Low	Base	High
 10-to-25-year units that REITs would buy	50.00%	100.00%	100.00%	Low counts half (renovated only). Under-10-year units always count.
 Units in communities that are big enough	75.00%	75.00%	100.00%	Assumption: 75% of units are in communities of about 80+ units. High applies no size limit.
-Pool today (units)	259888.86	341328.6872	455104.9162
+Pool today (units)	222616.8486	292376.9671	389835.9561
 Price per unit	210262.069	=AVERAGE(B8,D8)	377254.9126	Low = NIC average for buildings opened since 2000. High = what REITs paid in 2026. Base = midpoint.
 Pool value ($B)	=B7*B8/10^9	=C7*C8/10^9	=D7*D8/10^9
 Aging out each year, % of pool	5.52%	3.18%	3.18%	Units passing 25 years, or crossing 10 years without renovation in the low case
-Upgraded or bought from not-for-profits each year (units)	6344.588	6344.588	8459.4506	Assumptions, in Inputs
+Upgraded or bought from not-for-profits each year (units)	4619.6305	4619.6305	6159.5074	Assumptions, in Inputs
 REIT buying in 2027 (units)	66704.1711	69447.2319	54076.7353	Base and high hold the 2026 dollar pace. Low falls halfway back to 2025 public buying (about $7.7B, NIC). Divided by the price above.
 REIT buying as % of the pool	=B12/B7	=C12/C7	=D12/D7	Held constant: as the pool shrinks, so does buying
 Deliveries a year by 2033 (units)	10445	25000	40000	Low = today's pace. High is near the 2018 peak in starts (about 43,600).

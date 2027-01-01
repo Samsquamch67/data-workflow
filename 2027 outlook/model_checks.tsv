@@ -3,13 +3,13 @@ Estimates compared with independent figures.
 
 Check	This model	Independent figure	Difference	Comment
 National units vs. NIC outlook p. 27 (2025 units needed / 80+ growth)	1852500	=59939/0.033	=B5/C5-1	The outlook's own model implies nearly the same base
-Primary share of 99-metro units vs. share implied by occupancy	64.88%	=(0.9-0.894)/(0.9-0.891)	=B6/C6-1	4Q25: Primary 89.1%, Secondary 90.0%, combined 89.4%. Rounding makes this a loose check
-Public-owner units vs. ASHA 50	346650.5974	=627470*0.58	=B7/C7-1	2026 ASHA 50: top 50 owners hold 627,470 units, 58% with public companies. Includes nursing beds in CCRCs
-Average price, covered tiers vs. NIC MAP 3Q26	204727.0944	209595	=B8/C8-1	Traded assets skew newer than the stock, so $210,000 may flatter the total
-Total covered value ($B) vs. NIC implied market value ($B)	322.3684	327.7	=B9/C9-1	NIC, Summer 2024, senior housing only. A different unit definition and older prices
-Turnover: trailing volume / covered value vs. 2025 properties sold / communities	6.68%	7.20%	=B10/C10-1	Two routes to the market-wide sale rate
+Primary share of 99-metro units vs. share implied by occupancy	65.24%	=(0.9-0.894)/(0.9-0.891)	=B6/C6-1	4Q25: Primary 89.1%, Secondary 90.0%, combined 89.4%. Rounding makes this a loose check
+Public-owner units vs. ASHA 50	379554.86	=627470*0.58	=B7/C7-1	2026 ASHA 50: top 50 owners hold 627,470 units, 58% with public companies. Includes nursing beds in CCRCs
+Average price, covered tiers vs. base-case sale price	228010.2917	236004.1069	=B8/C8-1	Traded assets skew newer than the stock, so $210,000 may flatter the total
+Total covered value ($B) vs. NIC implied market value ($B)	294.0229	327.7	=B9/C9-1	NIC, Summer 2024, senior housing only. A different unit definition and older prices
+Turnover: trailing volume / covered value vs. 2025 properties sold / communities	7.33%	7.20%	=B10/C10-1	Two routes to the market-wide sale rate
 ASHA 50 net adds (Welltower, Ventas, AHR), year to June 2026, vs. their annualized units in this model	=18316+7879+4743	39599.869	=B11/C11-1	Third-quarter buying came after the ASHA cutoff, so the annualized 2026 figure should be higher
-Vintage value ties to TAM ($B)	161.4836	161.4836	=B12/C12-1	Should be zero
+Vintage value ties to TAM ($B)	150.2516	150.2516	=B12/C12-1	Should be zero
 
 
 Sources

@@ -43,7 +43,7 @@ Average as % of the past 12 months	=B39/B6
 Institutional-quality volume today ($B a year)	=B23	=B34	=AVERAGE(B43:C43)
 Long-run pace at the 16-year average sale rate ($B a year)	=B43*$B$40	=C43*$B$40	=AVERAGE(B44:C44)
 Long-run units a year	=B22*$B$40	44721.4921	=AVERAGE(B45:C45)	The REIT gap is converted to units at the 2026 average price REITs paid
-For comparison: roll-forward model, base case ($B a year)	7.3276			Independent method, REIT buyers only
+For comparison: roll-forward model, base case ($B a year)	7.0256			Independent method, REIT buyers only
 
 E. Senior housing volume by quarter ($M, p. 1 chart, +/-$40M)
 	Q1	Q2	Q3	Q4	Year

@@ -1,0 +1,15 @@
+TAM by market tier
+Units flow left to right: total stock, less not-for-profit, less public owners = private for-profit, the pool a buyer can go after.
+
+Tier	Total units	Not-for-profit %	Public owners %	Not-for-profit units	Public-owner units	Private for-profit units	Private share	Price per unit	Total value ($B)	Private for-profit value ($B)	Share of private value
+Primary (31 metros)	702982	28.00%	28.00%	=B5*C5	=B5*D5	=B5-E5-F5	=G5/B5	260659.4928	=B5*I5/10^9	=G5*I5/10^9	=K5/$K$14
+Secondary (68 metros)	374501	20.00%	23.00%	=B6*C6	=B6*D6	=B6-E6-F6	=G6/B6	204754.3446	=B6*I6/10^9	=G6*I6/10^9	=K6/$K$14
+Tertiary (115 metros)	212033	5.00%	19.00%	=B7*C7	=B7*D7	=B7-E7-F7	=G7/B7	160839.4966	=B7*I7/10^9	=G7*I7/10^9	=K7/$K$14
+NIC-covered total	=SUM(B5:B7)	=E8/B8	=F8/B8	=SUM(E5:E7)	=SUM(F5:F7)	=SUM(G5:G7)	=G8/B8	=J8*10^9/B8	=SUM(J5:J7)	=SUM(K5:K7)	=K8/$K$14
+Non-covered AL, 25+ units	229960.3483	17.40%	10.00%	=B9*C9	=B9*D9	=B9-E9-F9	=G9/B9	117948.9642	=B9*I9/10^9	=G9*I9/10^9	=K9/$K$14
+Non-covered AL, 4-25 beds	156258.21	13.00%	0.00%	=B10*C10	=B10*D10	=B10-E10-F10	=G10/B10	96503.698	=B10*I10/10^9	=G10*I10/10^9	=K10/$K$14
+IL and CCRC outside the 214 metros	333023.6517	17.40%	10.00%	=B11*C11	=B11*D11	=B11-E11-F11	=G11/B11	160839.4966	=B11*I11/10^9	=G11*I11/10^9	=K11/$K$14
+Other AL in the AHCA/NCAL count	141678.8961	13.00%	0.00%	=B12*C12	=B12*D12	=B12-E12-F12	=G12/B12	96503.698	=B12*I12/10^9	=G12*I12/10^9	=K12/$K$14
+Outside the 214 metros and small homes	=SUM(B9:B12)	=E13/B13	=F13/B13	=SUM(E9:E12)	=SUM(F9:F12)	=SUM(G9:G12)	=G13/B13	=J13*10^9/B13	=SUM(J9:J12)	=SUM(K9:K12)	=K13/$K$14
+U.S. total	=B8+B13	=E14/B14	=F14/B14	=E8+E13	=F8+F13	=G8+G13	=G14/B14	=J14*10^9/B14	=J8+J13	=K8+K13	=K14/$K$14
+Not-for-profits do sell, and public owners prune. Both are excluded from the private pool but would add to it.

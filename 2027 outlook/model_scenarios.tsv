@@ -2,50 +2,50 @@ Senior housing: low, base and high cases for TAM and pace
 Today's prices. TAM and pace use the same assumptions in each case.
 
 1. TAM	Low	Base	High	What it rests on
-Whole market: units	1789595.209	1844385.9592	1899176.7095	Primary, secondary, tertiary and non-covered AL. Low and high: NIC's 214 metros hold 80% or 90% of U.S. supply, not 85%.
-Whole market: average price per unit (NIC basis)	182800	209595	267613	Low = JLL 2025 average. Base = NIC past 12 months. High = NIC 3Q26 quarter.
-Whole market: value ($B)	296.3485	350.1906	460.4096	Adjusted down for the lower-priced tertiary and small AL units
-Institutional-quality pool, private owners: units	259888.86	341328.6872	455104.9162	Under 25 years old, NIC metros. Low counts half of the 10-to-25-year units; low and base need about 80+ units; high has no size limit.
+Whole market: units	2150437.1061	2150437.1061	2150437.1061	All U.S. units. AL: AHCA/NCAL. IL: NIC's national count.
+Whole market: average sale price per unit	209595	236004.1069	262413.2138	Low = NIC as reported, past 12 months. High = RCA, past 12 months, nursing care and the Janus transfer removed. Base = midpoint.
+Whole market: value ($B)	358.3141	403.4619	448.6097	Adjusted for where the units are, using NIC prices by metro
+Institutional-quality pool, private owners: units	222616.8486	292376.9671	389835.9561	Under 25 years old, NIC metros. Low counts half of the 10-to-25-year units; low and base need about 80+ units; high has no size limit.
 Institutional-quality pool: price per unit	210262.069	293758.4908	377254.9126	Low = NIC average for buildings opened since 2000. High = what REITs paid in 2026. Base = midpoint.
-Institutional-quality TAM today ($B)	54.6448	100.2682	171.6906
-Institutional-quality TAM in 2036, after ten years of buying ($B)	11.6627	38.017	110.4709	Shrinks because REITs buy faster than the market builds
+Institutional-quality TAM today ($B)	46.8079	85.8882	147.0675
+Institutional-quality TAM in 2036, after ten years of buying ($B)	8.7881	30.2459	90.7926	Shrinks because REITs buy faster than the market builds
 
 2. Pace: public REIT buying ($B a year)	Low	Base	High	What it rests on
 2026, annualized	20.4007	20.4007	20.4007	Nine months of company filings, U.S. only, times 4/3
-2027-31 average	8.8532	14.4134	16.674	Buying stays a constant share of a shrinking pool
-2032-36 average	3.6699	8.3464	13.1124
-Long-run pace	2.7244	7.3276	13.2303	Where additions to the pool equal losses
-Long-run pace (units a year)	12957.2611	24944.3366	35070.0096
-Capital REITs deploy over ten years ($B)	62.6159	113.7989	148.9318
+2027-31 average	8.2644	13.6271	16.1186	Buying stays a constant share of a shrinking pool
+2032-36 average	3.1346	7.5233	12.3821
+Long-run pace	2.4892	7.0256	12.9378	Where additions to the pool equal losses
+Long-run pace (units a year)	11838.337	23916.409	34294.5065
+Capital REITs deploy over ten years ($B)	56.9947	105.7523	142.5033
 Check: all buyers, long run ($B a year)	6.675	9.0873	11.4996	Separate method, from NIC sales history. The high case runs above it, so it needs a bigger market than NIC has recorded.
 
 3. What each case needs	Low	Base	High	What it rests on
 Deliveries a year by 2033 (units)	10445	25000	40000	Today: 10,445 a year
   as a multiple of today	=B23/10445	=C23/10445	=D23/10445	Record for any 12 months this century: 56,145
-Older buildings upgraded and not-for-profit sales (units a year)	6344.588	6344.588	8459.4506	NIC shows about 90 not-for-profit sales a year in 2023-25
-Share of the pool REITs buy each year	25.67%	20.35%	11.88%	NIC-tracked communities as a whole sold at about 7% in 2025. The base and low cases start well above that.
+Older buildings upgraded and not-for-profit sales (units a year)	4619.6305	4619.6305	6159.5074	NIC shows about 90 not-for-profit sales a year in 2023-25
+Share of the pool REITs buy each year	29.96%	23.75%	13.87%	NIC-tracked communities as a whole sold at about 7% in 2025. The base and low cases start well above that.
 REIT capital in 2027 ($B)	14.0254	20.4007	20.4007	Low: halfway back to 2025. Base and high: 2026 pace holds, which needs REIT stocks to keep trading well above asset value.
 
 4. Deliveries needed to hold a given REIT pace for good (units a year)	Low	Base	High	What it rests on
-$5B a year	25057.3626	14819.4842	9269.5993	Units bought, plus aging losses, less upgrades and not-for-profit sales
-$10B a year	57164.2675	36688.5105	27938.5883
-$15B a year	89271.1723	58557.5369	46607.5772
-$20B a year	121378.0771	80426.5632	65276.5661
+$5B a year	26158.6879	16312.0186	11259.6452	Units bought, plus aging losses, less upgrades and not-for-profit sales
+$10B a year	57450.2986	37756.96	29363.1875
+$15B a year	88741.9093	59201.9014	47466.7298
+$20B a year	120033.52	80646.8428	65570.2721
 Today's deliveries	10445	10445	10445	NIC MAP outlook, p. 27
 Record deliveries, 21st century	56145	56145	56145	Same
 
 5. Chart data: REIT buying by year ($B)	Low	Base	High
 2026	20.4007	20.4007	20.4007
 2027	14.0254	20.4007	20.4007
-2028	10.5007	16.542	18.1282
-2029	8.0754	13.5912	16.1981
-2030	6.4065	11.4912	14.7971
-2031	5.2581	10.0418	13.8457
-2032	4.4679	9.0901	13.2761
-2033	3.9241	8.5188	13.0307
-2034	3.55	8.2386	13.0608
-2035	3.2925	8.0242	13.0863
-2036	3.1153	7.8603	13.108
+2028	9.9316	15.8843	17.7361
+2029	7.2906	12.5843	15.5258
+2030	5.5868	10.3559	13.9709
+2031	4.4875	8.9105	12.9595
+2032	3.7784	8.0372	12.399
+2033	3.3209	7.582	12.2125
+2034	3.0257	7.4321	12.3362
+2035	2.8353	7.3227	12.4388
+2036	2.7125	7.2427	12.5239
 
 6. Rates and other buyers in 2027	Low	Base	High	What it rests on
 10-year Treasury in 2027	6.00%	5.10%	4.25%	Base = about today. Low = another 90 bps up. High = back to the 2024-25 average.

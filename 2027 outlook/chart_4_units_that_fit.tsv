@@ -1,0 +1,13 @@
+Chart 4: About one in seven U.S. units fits what REITs want to buy
+Thousands of units, base case
+Step	Units	Blank base	Bar height	Source
+All U.S. senior housing	2150.44	0	=B4	Our estimate from AHCA/NCAL and NIC MAP
+Small towns and small homes	-860.92	=SUM($B$4:B5)	=-B5	Our estimate; see the TAM, Vintage and Annual pace tabs
+Owned by nonprofits	-282.34	=SUM($B$4:B6)	=-B6	Our estimate; see the TAM, Vintage and Annual pace tabs
+Already owned by public companies	-323.26	=SUM($B$4:B7)	=-B7	Our estimate; see the TAM, Vintage and Annual pace tabs
+More than 25 years old	-294.09	=SUM($B$4:B8)	=-B8	Our estimate; see the TAM, Vintage and Annual pace tabs
+Fewer than about 80 units	-97.46	=SUM($B$4:B9)	=-B9	Our estimate; see the TAM, Vintage and Annual pace tabs
+Fits REIT buying criteria	=SUM(B4:B9)	0	=B10	Calculation
+
+Share of all units	=B10/B4			Calculation
+Chart type	Waterfall: stacked bar with Blank base set to no fill

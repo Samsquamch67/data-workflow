@@ -1,0 +1,19 @@
+Chart 7: REIT buying falls in every case
+U.S. senior housing purchases, $ billions a year in 2026 prices. 2026 is annualized; later years are estimates.
+Year	Low	Base	High	Source
+2026	20.4	20.4	20.4	Company filings, January to September, times 4/3
+2027	14	20.4	20.4	Our estimate; unrounded in the Scenarios tab
+2028	9.9	15.9	17.7	Our estimate; unrounded in the Scenarios tab
+2029	7.3	12.6	15.5	Our estimate; unrounded in the Scenarios tab
+2030	5.6	10.4	14	Our estimate; unrounded in the Scenarios tab
+2031	4.5	8.9	13	Our estimate; unrounded in the Scenarios tab
+2032	3.8	8	12.4	Our estimate; unrounded in the Scenarios tab
+2033	3.3	7.6	12.2	Our estimate; unrounded in the Scenarios tab
+2034	3	7.4	12.3	Our estimate; unrounded in the Scenarios tab
+2035	2.8	7.3	12.4	Our estimate; unrounded in the Scenarios tab
+2036	2.7	7.2	12.5	Our estimate; unrounded in the Scenarios tab
+
+Average, 2027-31	=AVERAGE(B5:B9)	=AVERAGE(C5:C9)	=AVERAGE(D5:D9)	Calculation
+Average, 2032-36	=AVERAGE(B10:B14)	=AVERAGE(C10:C14)	=AVERAGE(D10:D14)	Calculation
+Long-run pace	2.5	7	12.9	Our estimate: where additions equal losses
+Chart type	Line

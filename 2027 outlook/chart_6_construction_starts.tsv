@@ -1,0 +1,26 @@
+Chart 6: Construction starts are down 77% from their 2017 peak
+Senior housing units started, 99 largest metros. Last row is the 12 months through September 2026.
+Period	Units started	Change from 2017	Source
+2008	19547	=B4/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2009	9526	=B5/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2010	12080	=B6/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2011	16661	=B7/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2012	18988	=B8/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2013	23742	=B9/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2014	30720	=B10/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2015	40946	=B11/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2016	36523	=B12/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2017	41845	=B13/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2018	37923	=B14/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2019	35329	=B15/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2020	24276	=B16/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2021	30383	=B17/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2022	20553	=B18/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2023	12807	=B19/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2024	11542	=B20/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+2025	11200	=B21/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets
+Past 12 months	9455	=B22/$B$13-1	NIC MAP Construction Starts Trends, 3Q26, Primary and Secondary Markets. The latest quarter is preliminary and may be revised up.
+
+REIT units bought a year	54000		Our estimate: 2026 purchases, annualized and rounded
+Units bought per unit started	=B24/B22		Calculation
+Chart type	Column

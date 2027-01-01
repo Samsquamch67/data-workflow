@@ -1,0 +1,9 @@
+Chart 2: Without the location adjustment, we would land inside the Ventas range
+Value of all U.S. senior housing, $ billions
+Price choice	Value	Difference from base	Ventas low	Ventas high	Source
+NIC MAP prices only	358	=B4-$B$5	450	600	Our estimate: NIC MAP average sale price of about $210,000 a unit, adjusted for location
+Our base case	403	=B5-$B$5	450	600	Our estimate: midpoint price of about $236,000, adjusted for location
+RCA prices only	449	=B6-$B$5	450	600	Our estimate: adjusted RCA price of about $262,000, adjusted for location
+Base, no adjustment	507	=B7-$B$5	450	600	Our estimate: $236,000 on every unit, with no markdown for location or small homes
+
+Chart type	Horizontal bar, with Ventas low and high as a shaded band

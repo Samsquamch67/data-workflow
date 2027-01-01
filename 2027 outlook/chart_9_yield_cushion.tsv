@@ -1,0 +1,10 @@
+Chart 9: The extra return over Treasuries has shrunk to about one point
+Average senior housing and care cap rate minus the 10-year Treasury yield
+Period	Cap rate	10-year Treasury	Spread (percentage points)	Source
+2012-19	7.05%	2.23%	=(B4-C4)*100	MSCI Real Capital Analytics cap rates, including nursing care, our period averages; 10-year Treasury quarterly averages
+2020-21	6.62%	1.14%	=(B5-C5)*100	MSCI Real Capital Analytics cap rates, including nursing care, our period averages; 10-year Treasury quarterly averages
+2022-24	6.66%	3.74%	=(B6-C6)*100	MSCI Real Capital Analytics cap rates, including nursing care, our period averages; 10-year Treasury quarterly averages
+2025	7.57%	4.24%	=(B7-C7)*100	MSCI Real Capital Analytics cap rates, including nursing care, our period averages; 10-year Treasury quarterly averages
+3Q 2026	6.22%	4.93%	=(B8-C8)*100	MSCI Real Capital Analytics cap rates, including nursing care, our period averages; 10-year Treasury quarterly averages
+
+Chart type	Column: plot the spread

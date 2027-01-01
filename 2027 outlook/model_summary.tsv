@@ -4,13 +4,13 @@ As of December 31, 2026. Estimates built on NIC MAP reports, company filings and
 REIT buying of U.S. senior housing, today's prices	Low	Base	High
 2026 pace, annualized ($B)	20.4007	20.4007	20.4007
 Units that buys in 2027	66704.1711	69447.2319	54076.7353
-Private institutional-quality pool (units)	259888.86	341328.6872	455104.9162
-Average, 2027-31 ($B a year)	8.8532	14.4134	16.674
-Average, 2032-36 ($B a year)	3.6699	8.3464	13.1124
-10-year average ($B a year)	6.2616	11.3799	14.8932
-Long-run pace ($B a year)	2.7244	7.3276	13.2303
-Long-run pace (units a year)	12957.2611	24944.3366	35070.0096
-Years until the pool is empty if 2027 buying never slows	5	7	13+
+Private institutional-quality pool (units)	222616.8486	292376.9671	389835.9561
+Average, 2027-31 ($B a year)	8.2644	13.6271	16.1186
+Average, 2032-36 ($B a year)	3.1346	7.5233	12.3821
+10-year average ($B a year)	5.6995	10.5752	14.2503
+Long-run pace ($B a year)	2.4892	7.0256	12.9378
+Long-run pace (units a year)	11838.337	23916.409	34294.5065
+Years until the pool is empty if 2027 buying never slows	4	6	13+
 
 See Scenarios for the assumptions behind each case and what each one needs.
 Low, base and high cover public REITs only. The NIC lines below cover all buyers.
@@ -19,19 +19,20 @@ All buyers, institutional quality by age, size and buyer type	NIC as reported	Pl
 Sold a year now ($B)	11.9423	20.5739	16.2581
 Long-run pace ($B a year)	6.675	11.4996	9.0873
 Long-run pace (units a year)	31932.8993	44721.4921	38327.1957
-
+RCA cross-check: now, long run ($B a year)	22.1372	12.3734	  First figure is now, second is long run.
 Backup: the whole market
 Tier	Total units	Total value ($B)	Private for-profit units	Private for-profit value ($B)	Private share of units	Confidence in units
-Primary (31 metros)	702565.2174	169.3423	330205.6522	79.5909	47.00%	High
-Secondary (68 metros)	380295.1685	75.7226	197753.4876	39.3757	52.00%	Medium
-Tertiary (115 metros)	491764.6141	77.3036	270470.5377	42.517	55.00%	Low
-Non-covered AL, 25+ units	113502.7492	13.0843	82402.996	9.4992	72.60%	Low
-Non-covered AL, 4-25 beds	156258.21	14.7379	135944.6427	12.822	87.00%	Medium
-Total	1844385.9592	350.1906	1016777.3162	183.8047	55.13%
-
+Primary (31 metros)	702982	183.2389	309312.08	80.6251	44.00%	High
+Secondary (68 metros)	374501	76.6807	213465.57	43.708	57.00%	Medium
+Tertiary (115 metros)	212033	34.1033	161145.08	25.9185	76.00%	Low
+Non-covered AL, 25+ units	229960.3483	27.1236	166951.2129	19.6917	72.60%	Low
+Non-covered AL, 4-25 beds	156258.21	15.0795	135944.6427	13.1192	87.00%	Medium
+IL and CCRC outside the 214 metros	333023.6517	53.5634	241775.1711	38.887	72.60%	Low
+Other AL in the AHCA/NCAL count	141678.8961	13.6725	123260.6396	11.8951	87.00%	Medium
+U.S. total	2150437.1061	403.4619	1351854.3963	233.8446	62.86%
 Main cautions
 Pool width, deliveries and price by tier are my assumptions. NIC sales and property data would replace them.
-Tertiary units are a residual from NIC's "approximately 85%" coverage figure and could be off by 90,000 or more.
+Unit counts for all three market tiers are NIC's own, 3Q26. Not-for-profit shares in secondary (20%) and tertiary (5%) markets are assumptions.
 Not-for-profit sales, public-owner disposals and portfolio mergers are not counted, so actual volume can run higher.
 Active adult, skilled nursing and non-U.S. assets are excluded.
 

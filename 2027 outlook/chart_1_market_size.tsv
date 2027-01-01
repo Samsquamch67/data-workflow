@@ -1,0 +1,7 @@
+Chart 1: We value the market at about $403 billion; Ventas starts at $450 billion
+Value of all U.S. senior housing, $ billions
+Estimate	Low	Base	High	Low-to-high width	Source	Link
+Our estimate	358	403	449	=D4-B4	Our estimates from NIC MAP, RCA and AHCA/NCAL data
+Ventas estimate	450		600	=D5-B5	Ventas March 2026 investor presentation, slide 22	https://s203.q4cdn.com/581756553/files/doc_presentations/2026/03/March_Investor_Presentation.pdf
+
+Chart type	Stacked horizontal bar: Low (no fill), then the width. Add the base as a marker.

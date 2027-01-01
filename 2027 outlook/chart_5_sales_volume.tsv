@@ -1,0 +1,20 @@
+Chart 5: Sales have more than doubled from their long-run average
+U.S. senior housing and nursing care sales, $ billions. Past 12 months is through September 2026, without Janus Living.
+Period	Volume	2013-2025 average	Source
+2013	14.3	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2014	19.1	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2015	22.1	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2016	14.9	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2017	16.4	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2018	15.8	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2019	19	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2020	10.6	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2021	21	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2022	14.1	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2023	11.2	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2024	14.7	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+2025	23	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026
+Past 12 months	34.9	=AVERAGE($B$4:$B$16)	MSCI Real Capital Analytics, sales of $2.5 million and up, updated Dec 17, 2026. We removed an estimated $4.3 billion for the Janus Living transfer.
+
+Past 12 months vs. average	=B17/C17		Calculation: multiple of the average
+Chart type	Column, with the average as a line

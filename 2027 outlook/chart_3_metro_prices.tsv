@@ -1,0 +1,17 @@
+Chart 3: Senior housing prices vary widely by metro
+Estimated price per unit, $ thousands. Six highest and six lowest metros with at least 30 sales since 2021.
+Metro	Price	Base-case average sale	Price vs. average	Source
+San Francisco	400	236	=B4/C4-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+Denver	392	236	=B5/C5-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+Baltimore	348	236	=B6/C6-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+New York	343	236	=B7/C7-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+Washington, DC	338	236	=B8/C8-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+Phoenix	320	236	=B9/C9-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+Cincinnati	181	236	=B10/C10-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+Rochester, NY	178	236	=B11/C11-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+Indianapolis	169	236	=B12/C12-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+St. Louis	168	236	=B13/C13-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+Pittsburgh	163	236	=B14/C14-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+Columbus, OH	148	236	=B15/C15-1	Our estimate from the NIC MAP 2Q26 Transaction Monitor metro map, at our base-case price level
+
+Chart type	Horizontal bar, with the average as a vertical line
